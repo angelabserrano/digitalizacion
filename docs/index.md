@@ -11,7 +11,7 @@ Este módulo aborda la transformación digital desde una perspectiva transversal
 
 - [UD1. Digitalización de los sectores productivos](ud1.md)
 - [UD2. Tecnologías digitales habilitadoras](ud2.md)
-- [UD3. La nube](ud3.md) <span class="badge-proximamente">Próximamente</span>
+- [UD3. La nube](ud3.md)
 - [UD4. Aplicación de la inteligencia artificial](ud4.md) <span class="badge-proximamente">Próximamente</span>
 - [UD5. Análisis de datos y ciberseguridad](ud5.md) <span class="badge-proximamente">Próximamente</span>
 - [UD6. Proyecto de transformación digital](ud6.md) <span class="badge-proximamente">Próximamente</span>
