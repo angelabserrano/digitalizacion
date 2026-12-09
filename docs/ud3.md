@@ -28,6 +28,22 @@ El **NIST** (Instituto Nacional de Estándares y Tecnología de EE. UU.) define 
 ??? note "Ver respuesta"
     No. Fallan el **autoservicio bajo demanda** (hay que pedirlo por teléfono y esperar), la **elasticidad rápida** (no escala de forma ágil) y el **servicio medido / pago por uso** (cuota fija). Es alquilar hardware, no computación en la nube.
 
+### 1.1. Breve historia de la nube
+
+La idea de la nube es mucho más antigua que la palabra:
+
+| Año | Hito |
+|---|---|
+| 1961 | **John McCarthy**, pionero de la inteligencia artificial, plantea en el MIT que la informática podría llegar a ofrecerse como un **servicio público**, igual que el agua, la electricidad o el teléfono. |
+| Años 60-70 | Los grandes ordenadores (*mainframes*) se usan en **tiempo compartido**: muchos usuarios trabajan a la vez, desde terminales, con un único equipo central. |
+| 1999 | **Salesforce** ofrece su gestor de clientes (CRM) a través del navegador, sin instalar nada: es el origen del **SaaS**. |
+| 2006 | **Amazon Web Services** lanza S3 (almacenamiento) y EC2 (servidores virtuales), que se alquilan por horas: nace el **IaaS** moderno. Ese mismo año se populariza el término *cloud computing*. |
+| 2008 | **Google App Engine** permite publicar aplicaciones sin gestionar servidores: uno de los primeros **PaaS**. Dropbox lleva el almacenamiento en la nube al gran público. |
+| 2009-2010 | Se suman nuevos grandes proveedores: **Alibaba Cloud** (2009) y **Microsoft Azure** (2010); después, IBM y Oracle. |
+| 2011 | El **NIST** publica la definición de computación en la nube vista en el apartado 1. Llegan Office 365 (2011) y Google Drive (2012). |
+| 2020 | La pandemia de COVID-19 dispara el teletrabajo, la formación en línea y la videoconferencia, y con ellos el uso de la nube. |
+| Década de 2020 | La **IA generativa** se ofrece principalmente desde la nube, y crece el debate sobre la **soberanía digital** en Europa (apartado 5). |
+
 ## 2. Funciones y posibilidades de la nube
 
 Más allá de *dónde* están los recursos, conviene saber **para qué** se usa la nube.
@@ -308,13 +324,9 @@ El almacenamiento en la nube es uno de los servicios más extendidos, tanto a ni
 
 ## 9. Seguridad, privacidad y cumplimiento normativo en la nube
 
+### 9.1. El modelo de responsabilidad compartida
+
 Un concepto clave para entender la seguridad en la nube es el **modelo de responsabilidad compartida**: el proveedor de la nube es responsable de la seguridad *de* la nube (la infraestructura física, la red, la virtualización), mientras que el cliente es responsable de la seguridad *en* la nube (la configuración de sus servicios, la gestión de accesos, el cifrado de sus propios datos, las copias de seguridad de su información). Un fallo de seguridad muy habitual no es un fallo del proveedor, sino una mala configuración por parte del cliente (por ejemplo, dejar un almacenamiento en la nube accesible públicamente por error).
-
-Aspectos normativos relevantes en el contexto europeo y español:
-
-- **RGPD** (Reglamento General de Protección de Datos) y **LOPDGDD** (Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales): regulan el tratamiento de datos personales, también cuando se almacenan en la nube (se desarrolla con detalle en la UD5).
-- **Localización de los datos**: en qué país físico se encuentran los servidores donde se almacenan los datos, relevante por motivos legales y de soberanía digital.
-- **Esquema Nacional de Seguridad (ENS)**: normativa española que establece los principios y requisitos de seguridad que deben cumplir las administraciones públicas, también aplicable cuando contratan servicios en la nube.
 
 !!! question "💡 Comprueba que lo has entendido"
     Una empresa deja por error un almacenamiento en la nube accesible públicamente y se filtran datos de clientes. El proveedor alega que su infraestructura no ha fallado en ningún momento.
@@ -323,6 +335,43 @@ Aspectos normativos relevantes en el contexto europeo y español:
 
 ??? note "Ver respuesta"
     Del **cliente**. El proveedor responde de la seguridad *de* la nube (infraestructura física, red, virtualización); la **configuración de los servicios y la gestión de accesos** son seguridad *en* la nube, responsabilidad del cliente. Una mala configuración es el fallo más habitual.
+
+### 9.2. Ataques e incidentes en la nube
+
+Cuanto más se usa la nube, más atractiva resulta para los ciberdelincuentes. Se considera **ataque a la nube** cualquier ataque dirigido contra servicios alojados en plataformas de nube (SaaS, PaaS o IaaS) o contra las cuentas con las que se gestionan. Las causas más habituales de incidente son:
+
+- **Mala configuración**: almacenamiento o bases de datos accesibles desde internet sin contraseña, puertos abiertos o permisos más amplios de lo necesario. Le puede ocurrir a cualquiera: en diciembre de 2019, **Microsoft** dejó expuestos durante unas semanas unos **250 millones de registros** de su servicio de atención al cliente por unas reglas de seguridad mal configuradas en sus bases de datos. Su infraestructura no falló; falló la configuración.
+- **Cuentas comprometidas**: contraseñas débiles o reutilizadas, robadas mediante *phishing* o con programas maliciosos que las capturan del equipo del usuario. En 2024, unos atacantes accedieron a las cuentas de unas **165 organizaciones** clientes de la plataforma de datos **Snowflake** (entre ellas Ticketmaster y el Banco Santander) con credenciales robadas en cuentas que no tenían activada la verificación en dos pasos. La plataforma no fue vulnerada: bastó con entrar por la puerta con la llave de otro.
+- **Claves y secretos expuestos**: claves de acceso a la nube publicadas por descuido, por ejemplo en el código de un repositorio público.
+- **Otros**: *ransomware* que cifra también los datos sincronizados (apartado 8), ataques de denegación de servicio o vulnerabilidades en las aplicaciones que el cliente despliega.
+
+**Medidas básicas de protección** (todas son responsabilidad del cliente):
+
+- Activar la **autenticación multifactor (MFA)** en todas las cuentas, empezando por las de administración.
+- Aplicar el **mínimo privilegio**: cada usuario o aplicación, solo con los permisos que necesita.
+- Revisar la configuración con las herramientas que ofrece el propio proveedor, que avisan de recursos expuestos.
+- Cifrar los datos, activar los **registros de actividad y las alertas**, y mantener **copias de seguridad** con versiones (apartado 8).
+
+!!! tip "¿Hay que cambiar la contraseña cada pocos meses?"
+    Ya no se recomienda. Obligar a cambiarla periódicamente lleva a elegir contraseñas previsibles (*Verano2025!*, *Verano2026!*). Las recomendaciones actuales, como las del NIST, aconsejan contraseñas **largas y únicas** para cada servicio, un **gestor de contraseñas** y la **MFA**, y cambiarlas solo si hay indicios de que se han visto comprometidas.
+
+**Gestión de incidentes.** Los grandes proveedores publican guías para que sus clientes sepan actuar ante un incidente (véanse los enlaces al final de la unidad). Los pasos son similares en todas: **detectar** el incidente, **contenerlo** (por ejemplo, revocando las credenciales robadas), **eliminar** la causa, **recuperar** el servicio y **aprender** de lo ocurrido. Si se han visto afectados datos personales, el RGPD obliga a notificarlo a la autoridad de control (en España, la AEPD) en un plazo máximo de **72 horas**.
+
+!!! question "💡 Comprueba que lo has entendido"
+    Un atacante obtiene, mediante un correo de *phishing*, la contraseña de la cuenta de administración de la nube de una empresa y borra varios servidores. La cuenta no tenía activada la MFA.
+
+    **¿Ha fallado la seguridad del proveedor? ¿Qué medida lo habría evitado y qué debe hacer primero la empresa?**
+
+??? note "Ver respuesta"
+    **No**: se trata de una **cuenta comprometida**, y la gestión de accesos es responsabilidad del cliente. La **autenticación multifactor** habría impedido entrar solo con la contraseña. Lo primero es **contener** el incidente: cambiar la contraseña, cerrar las sesiones abiertas y revocar las claves de acceso. Después, restaurar desde las copias de seguridad y revisar qué más ha tocado el atacante.
+
+### 9.3. Cumplimiento normativo
+
+Aspectos normativos relevantes en el contexto europeo y español:
+
+- **RGPD** (Reglamento General de Protección de Datos) y **LOPDGDD** (Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales): regulan el tratamiento de datos personales, también cuando se almacenan en la nube (se desarrolla con detalle en la UD5).
+- **Localización de los datos**: en qué país físico se encuentran los servidores donde se almacenan los datos, relevante por motivos legales y de soberanía digital.
+- **Esquema Nacional de Seguridad (ENS)**: normativa española que establece los principios y requisitos de seguridad que deben cumplir las administraciones públicas, también aplicable cuando contratan servicios en la nube.
 
 ## 10. Los centros de datos
 
@@ -372,6 +421,14 @@ Microsoft no llegó a comercializar los centros submarinos: en 2024 confirmó qu
 
 Como se avanzó en la UD1, los centros de datos que sostienen la nube consumen cantidades muy significativas de electricidad y, en muchos casos, de agua para refrigeración. Los grandes proveedores de nube compiten actualmente por mejorar su eficiencia energética, mediante indicadores como el **PUE (*Power Usage Effectiveness*)**, que mide la relación entre la energía total consumida por un centro de datos y la que realmente utilizan sus equipos informáticos (cuanto más próximo a 1, más eficiente es el centro de datos), así como mediante el uso de energías renovables y la ubicación de centros de datos en climas fríos que reducen la necesidad de refrigeración activa.
 
+Se habla de **nube verde** (*green cloud*) para referirse al conjunto de prácticas que reducen el impacto ambiental de la nube. Sus objetivos son **maximizar la eficiencia energética**, **alargar la vida y reciclar los equipos** y **minimizar el uso de materiales peligrosos**. Entre las medidas más importantes están:
+
+- **Energías renovables**: los grandes proveedores compran o generan electricidad solar, eólica e hidroeléctrica para sus centros de datos.
+- **IA para ahorrar energía**: algoritmos que ajustan la refrigeración en cada momento según la carga y la temperatura exterior.
+- **Reutilizar el calor**: en lugar de expulsarlo al exterior, el calor de los servidores se aprovecha para calentar viviendas y edificios mediante redes de **calefacción urbana**. En Estocolmo (Suecia) es una práctica impulsada por la propia ciudad, y en Odense (Dinamarca) el centro de datos de Meta calienta miles de viviendas.
+- **Economía circular de los equipos**: los servidores se renuevan cada pocos años. En lugar de desecharlos, se reacondicionan y revenden, se reutilizan sus componentes o se recuperan los materiales valiosos (cobre, oro, tierras raras). La basura electrónica contiene además sustancias peligrosas, como plomo o mercurio, y en Europa debe gestionarse como residuo de aparatos eléctricos y electrónicos (**RAEE**). Antes de reutilizar o reciclar un disco, hay que **borrar los datos de forma segura** o destruirlo.
+- **Compartir la infraestructura**: muchas empresas tienen servidores propios funcionando a una fracción de su capacidad. Al usar IaaS, los recursos se comparten entre muchos clientes y los equipos del proveedor trabajan mucho más aprovechados, con lo que se necesita menos hardware y menos energía para el mismo trabajo.
+
 !!! question "💡 Comprueba que lo has entendido"
     El centro de datos A tiene un PUE de 1,1 y el centro de datos B, un PUE de 1,8.
 
@@ -379,6 +436,16 @@ Como se avanzó en la UD1, los centros de datos que sostienen la nube consumen c
 
 ??? note "Ver respuesta"
     El **A** (PUE 1,1). El PUE es la relación entre la energía total que consume el centro de datos y la que usan realmente sus equipos informáticos: cuanto más cerca de 1, menos energía se "pierde" en refrigeración y otros usos. Un PUE de 1,8 significa que por cada vatio útil se consumen 0,8 adicionales.
+
+!!! question "💡 Comprueba que lo has entendido"
+    Una empresa tiene en su oficina tres servidores propios que funcionan las 24 horas a un 10 % de su capacidad, y va a renovarlos. Se plantea pasar sus servicios a IaaS.
+
+    **Indica dos motivos por los que el cambio puede ser más sostenible y qué debe hacer con los servidores antiguos.**
+
+??? note "Ver respuesta"
+    - **Mejor aprovechamiento**: en la nube los recursos se comparten y los equipos trabajan cerca de su capacidad, en lugar de tres servidores casi ociosos consumiendo energía.
+    - **Centros de datos más eficientes**: PUE más bajo, energías renovables y, en algunos casos, reutilización del calor.
+    - **Servidores antiguos**: borrar los datos de forma segura y entregarlos para su reacondicionamiento o a un gestor autorizado de RAEE, nunca a la basura.
 
 ---
 
@@ -405,6 +472,56 @@ Para cada escenario, decide en qué capa se procesarían los datos y justifícal
 3. Un sensor de temperatura con batería que solo envía un aviso si supera un umbral.
 4. Un servidor en una nave industrial que reúne los datos de todas sus máquinas y decide qué sube al centro de datos.
 5. La copia de seguridad diaria de los archivos de la oficina.
+
+<span class="actividad-titulo">**Actividad 3.5 — ¿En qué nivel trabajas?**</span>
+
+Indica en qué nivel de servicio (IaaS, PaaS o SaaS) se realiza cada tarea y justifícalo brevemente:
+
+1. Crear una máquina virtual y elegir su sistema operativo.
+2. Ampliar la memoria RAM de un servidor virtual.
+3. Configurar una red virtual y sus reglas de cortafuegos.
+4. Subir el código de una aplicación web a una plataforma que la ejecuta y la escala automáticamente.
+5. Crear una base de datos gestionada para una aplicación que estás programando.
+6. Enviar un correo electrónico desde Gmail.
+7. Registrar una factura en un ERP en la nube.
+8. Dar de alta a un nuevo empleado en Microsoft 365 y asignarle una licencia.
+
+<span class="actividad-titulo">**Actividad 3.6 — Debate: ¿centros de datos bajo el mar?**</span>
+
+La clase se divide en dos equipos: uno defiende la instalación de centros de datos submarinos como el Project Natick (apartado 10.2) y el otro se opone. Cada equipo prepara al menos tres argumentos (coste, fiabilidad, latencia, energía, impacto ambiental, mantenimiento...) apoyados en información que encuentre en internet. Tras el debate, redactad entre todos una conclusión: ¿por qué crees que Microsoft no siguió adelante con el proyecto?
+
+<span class="actividad-titulo">**Actividad 3.7 — ¿Dónde está la nube?**</span>
+
+Elige un proveedor (Google Cloud, AWS o Microsoft Azure) y busca en su web el mapa de sus regiones de nube (tienes los enlaces al final de la unidad).
+
+1. ¿Cuántas regiones tiene y en cuántos continentes?
+2. ¿Tiene alguna región en España? ¿Dónde y desde cuándo?
+3. Si una empresa de tu localidad quisiera alojar allí una aplicación con datos de clientes, ¿qué región le recomendarías y por qué?
+4. Busca dónde están los centros de datos de Google y explica, con los criterios del apartado 10.1, por qué crees que se eligió alguna de esas ubicaciones.
+
+## Enlaces web de interés
+
+**Conceptos y normativa**
+
+- [Definición de computación en la nube del NIST (SP 800-145)](https://csrc.nist.gov/pubs/sp/800/145/final), en inglés.
+- [Esquema Nacional de Seguridad (CCN)](https://ens.ccn.cni.es/).
+- [Agencia Española de Protección de Datos (AEPD)](https://www.aepd.es/): guías sobre protección de datos y notificación de brechas.
+- [INCIBE: ciberseguridad para empresas](https://www.incibe.es/empresas).
+
+**Principales proveedores y sus regiones**
+
+- [AWS: infraestructura global](https://aws.amazon.com/es/about-aws/global-infrastructure/).
+- [Google Cloud: ubicaciones](https://cloud.google.com/about/locations).
+- [Microsoft Azure: infraestructura global](https://azure.microsoft.com/es-es/explore/global-infrastructure/).
+- [Centros de datos de Google](https://www.google.com/about/datacenters/).
+- [Project Natick (Microsoft)](https://natick.research.microsoft.com/), en inglés.
+
+**Seguridad y respuesta a incidentes**
+
+- [AWS: modelo de responsabilidad compartida](https://aws.amazon.com/es/compliance/shared-responsibility-model/).
+- [AWS: guía de respuesta a incidentes de seguridad](https://docs.aws.amazon.com/whitepapers/latest/aws-security-incident-response-guide/), en inglés.
+- [Google Cloud: respuesta a incidentes](https://cloud.google.com/docs/security/incident-response), en inglés.
+- [Microsoft: introducción a la respuesta a incidentes](https://learn.microsoft.com/es-es/security/operations/incident-response-overview).
 
 ## Mapa conceptual
 
@@ -468,3 +585,12 @@ Para cada escenario, decide en qué capa se procesarían los datos y justifícal
 
 ??? question "18. Cita una ventaja y un inconveniente de los centros de datos submarinos como el Project Natick."
     **Ventaja**: refrigeración gratuita con el agua del mar (y menos averías, o cercanía a la población costera). **Inconveniente**: no se pueden reparar sin sacarlos a la superficie (o el coste de los cables de energía y red, o el posible impacto ambiental).
+
+??? question "19. ¿Qué empresa popularizó el modelo SaaS y qué aportó AWS en 2006?"
+    **Salesforce**, que en 1999 empezó a ofrecer su CRM a través del navegador. En 2006, **AWS** lanzó S3 y EC2, almacenamiento y servidores virtuales de pago por uso, que marcaron el inicio del IaaS moderno.
+
+??? question "20. Cita dos causas habituales de incidentes de seguridad en la nube y una medida contra cada una."
+    **Mala configuración** (por ejemplo, almacenamiento accesible desde internet): revisar la configuración con las herramientas del proveedor y aplicar el mínimo privilegio. **Cuentas comprometidas** (contraseñas débiles o robadas): activar la autenticación multifactor y usar contraseñas largas y únicas.
+
+??? question "21. ¿Qué es la nube verde? Cita dos medidas que la hacen posible."
+    El conjunto de prácticas que reducen el impacto ambiental de la nube. Por ejemplo: usar energías renovables, reutilizar el calor de los centros de datos para calefacción urbana, reacondicionar y reciclar los equipos (RAEE) o compartir la infraestructura para aprovecharla mejor.
