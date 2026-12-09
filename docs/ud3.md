@@ -194,9 +194,28 @@ No hay que confundirla con la nube híbrida: la **híbrida** combina nube **púb
 
 ## 5. Principales proveedores y soberanía digital
 
+### 5.1. Principales proveedores
+
 Los tres grandes proveedores globales de nube pública son **Amazon Web Services (AWS)**, **Microsoft Azure** y **Google Cloud Platform (GCP)**, que concentran la mayor parte del mercado mundial. Junto a ellos existen proveedores especializados o regionales, incluidos proveedores europeos (como OVHcloud o Ionos) que se promocionan destacando el cumplimiento estricto de la normativa europea de protección de datos.
 
-Esto conecta con el concepto de **soberanía digital**: la capacidad de un país, una administración o una empresa de mantener el control sobre sus datos e infraestructuras digitales, sin depender en exceso de proveedores extranjeros sujetos a legislaciones distintas (por ejemplo, normativa de un tercer país que pudiera obligar a ese proveedor a facilitar acceso a los datos alojados, incluso si el cliente está en la Unión Europea). Es un factor cada vez más relevante en las decisiones de contratación de servicios en la nube por parte de administraciones públicas y empresas que manejan datos sensibles.
+### 5.2. Residencia de datos, jurisdicción y soberanía digital
+
+Al elegir un proveedor de nube aparecen tres conceptos que a menudo se confunden, pero que responden a preguntas distintas:
+
+- **Residencia de datos**: **dónde** se guardan físicamente los datos, es decir, en qué país o región están los centros de datos que los almacenan. La elige normalmente el cliente al seleccionar la región (apartado 10.1). Por ejemplo: «nuestros datos están en la región de Madrid».
+- **Jurisdicción**: **qué leyes** se aplican a esos datos y, por tanto, **qué autoridades** pueden exigir acceder a ellos. No depende solo de dónde están los datos, sino también de **dónde tiene su sede el proveedor**. Así, la ley estadounidense *CLOUD Act* (2018) permite a las autoridades de EE. UU. exigir a las empresas sujetas a su jurisdicción los datos que tengan bajo su control, aunque estén almacenados fuera de EE. UU. Y al revés: el RGPD protege los datos de las personas que están en la UE aunque se traten fuera de ella, y solo permite enviarlos a terceros países con garantías adecuadas.
+- **Soberanía digital**: la capacidad de una persona, empresa, administración o país de **controlar y decidir** sobre sus datos, su infraestructura y su tecnología **sin depender de terceros** que puedan imponer otras reglas. Va más allá de las dos anteriores: además de la residencia y la jurisdicción, incluye **quién opera** los sistemas (con qué personal y desde dónde), **quién tiene las claves de cifrado** y si se puede **cambiar de proveedor** sin quedar atrapado (*vendor lock-in*, apartado 6).
+
+| | **Residencia de datos** | **Jurisdicción** | **Soberanía digital** |
+|---|---|---|---|
+| Pregunta que responde | ¿Dónde están los datos? | ¿Qué leyes se aplican y quién puede exigir acceder a ellos? | ¿Quién controla de verdad los datos y la tecnología? |
+| De qué depende | De la ubicación de los centros de datos (región) | De dónde están los datos, de la sede del proveedor y de dónde están las personas afectadas | De la residencia, la jurisdicción, quién opera los sistemas, quién guarda las claves y la capacidad de cambiar de proveedor |
+| Cómo se asegura | Eligiendo la región en el contrato o en la consola del proveedor | Eligiendo proveedores sujetos solo a la legislación deseada y revisando el contrato | Combinando todo lo anterior: proveedores o nubes soberanas, cifrado con claves propias, estándares abiertos que faciliten migrar |
+
+!!! tip "Una analogía: la caja fuerte"
+    Imagina que guardas documentos en una caja fuerte de alquiler. La **residencia** es la ciudad donde está la caja. La **jurisdicción** es qué jueces pueden ordenar que se abra, lo que depende también de quién es el dueño del banco. La **soberanía** es si la llave la tienes tú y si puedes llevarte los documentos a otro banco cuando quieras.
+
+Lo importante es que **una cosa no garantiza la otra**: tener los datos en Madrid (residencia en la UE) con un proveedor con sede en EE. UU. no evita que ese proveedor esté sujeto también a la jurisdicción estadounidense. Por eso, para datos especialmente sensibles, han surgido las llamadas **nubes soberanas**: proveedores europeos o servicios de los grandes proveedores operados por empresas europeas independientes (por ejemplo, S3NS, de Thales con tecnología de Google, en Francia), y opciones de **cifrado con claves gestionadas por el propio cliente**, para que ni el proveedor pueda leer los datos sin su permiso. A escala europea, iniciativas como **Gaia-X** buscan reglas comunes para una nube europea interoperable y fiable.
 
 !!! question "💡 Comprueba que lo has entendido"
     Una administración pública europea descarta a un proveedor porque su matriz está sujeta a leyes de un tercer país que podrían obligarle a entregar datos alojados aunque el cliente esté en la UE.
@@ -204,7 +223,21 @@ Esto conecta con el concepto de **soberanía digital**: la capacidad de un país
     **¿Qué concepto está pesando en esa decisión?**
 
 ??? note "Ver respuesta"
-    La **soberanía digital**: mantener el control sobre los datos y las infraestructuras propias sin quedar sujeto a legislaciones extranjeras. La **localización de los datos** y el cumplimiento del RGPD son factores relacionados.
+    La **jurisdicción** a la que está sujeto el proveedor, y con ella la **soberanía digital** de la administración: aunque los datos residan en la UE, la sede del proveedor podría someterlos a leyes extranjeras y la administración perdería el control sobre quién puede acceder a ellos.
+
+!!! question "💡 Comprueba que lo has entendido"
+    Clasifica cada afirmación según se refiera a la **residencia de datos**, la **jurisdicción** o la **soberanía digital**:
+
+    1. «Hemos configurado todos nuestros servicios en la región de Fráncfort».
+    2. «Como el proveedor tiene su sede en un tercer país, sus autoridades podrían pedirle nuestros datos».
+    3. «Ciframos los datos con claves que solo guardamos nosotros y usamos formatos abiertos para poder cambiar de proveedor en cualquier momento».
+    4. «Al tratar datos de clientes europeos, se nos aplica el RGPD aunque nuestros servidores estén fuera de la UE».
+
+??? note "Ver respuesta"
+    1. **Residencia de datos**: indica dónde se guardan físicamente.
+    2. **Jurisdicción**: qué leyes y autoridades pueden exigir acceso, por la sede del proveedor.
+    3. **Soberanía digital**: control real sobre los datos (las claves) y capacidad de cambiar de proveedor.
+    4. **Jurisdicción**: qué leyes se aplican, en este caso por dónde están las personas afectadas.
 
 ## 6. Ventajas e inconvenientes de migrar a la nube
 
@@ -375,7 +408,7 @@ Cuanto más se usa la nube, más atractiva resulta para los ciberdelincuentes. S
 Aspectos normativos relevantes en el contexto europeo y español:
 
 - **RGPD** (Reglamento General de Protección de Datos) y **LOPDGDD** (Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales): regulan el tratamiento de datos personales, también cuando se almacenan en la nube (se desarrolla con detalle en la UD5).
-- **Localización de los datos**: en qué país físico se encuentran los servidores donde se almacenan los datos, relevante por motivos legales y de soberanía digital.
+- **Residencia de los datos y transferencias internacionales**: en qué país se almacenan los datos y si salen de la UE, algo que el RGPD solo permite con garantías adecuadas. Recuerda que la residencia no determina por sí sola la jurisdicción (apartado 5.2).
 - **Esquema Nacional de Seguridad (ENS)**: normativa española que establece los principios y requisitos de seguridad que deben cumplir las administraciones públicas, también aplicable cuando contratan servicios en la nube.
 
 ## 10. Los centros de datos
@@ -561,8 +594,8 @@ Elige un proveedor (Google Cloud, AWS o Microsoft Azure) y busca en su web el ma
 ??? question "8. ¿En qué consiste la regla 3-2-1 de copias de seguridad?"
     Mantener al menos 3 copias de los datos, en 2 soportes distintos, con 1 copia fuera de las instalaciones (por ejemplo, en la nube).
 
-??? question "9. ¿Qué es la soberanía digital?"
-    La capacidad de un país, una administración o una empresa de mantener el control sobre sus datos e infraestructuras digitales, sin depender en exceso de proveedores extranjeros sujetos a legislaciones distintas.
+??? question "9. ¿Qué diferencia hay entre residencia de datos, jurisdicción y soberanía digital?"
+    La **residencia de datos** indica dónde se guardan físicamente los datos. La **jurisdicción**, qué leyes se les aplican y qué autoridades pueden exigir acceder a ellos, lo que depende también de la sede del proveedor. La **soberanía digital** es la capacidad de controlar de verdad los datos y la tecnología sin depender de terceros: incluye las dos anteriores y además quién opera los sistemas, quién guarda las claves de cifrado y si se puede cambiar de proveedor.
 
 ??? question "10. Cita tres funciones principales de la nube."
     Por ejemplo: almacenamiento e intercambio de información, procesamiento de datos bajo demanda, ejecución de aplicaciones y APIs, bases de datos gestionadas, copia de seguridad y recuperación ante desastres, y plataforma de desarrollo y despliegue.
