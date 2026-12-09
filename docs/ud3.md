@@ -9,6 +9,11 @@
 
 La **computación en la nube (*cloud computing*)** es un modelo que permite acceder bajo demanda, a través de internet, a recursos informáticos compartidos (servidores, almacenamiento, bases de datos, redes, software) sin necesidad de que el usuario los posea ni los administre físicamente.
 
+<figure markdown="span">
+  ![Esquema del funcionamiento de la nube: el usuario accede desde su dispositivo (PC, tableta o móvil), se conecta a través de internet con el proveedor de servicios en la nube (AWS, Microsoft Azure, Google Cloud...), que dirige la petición a su centro de datos, donde servidores, almacenamiento y aplicaciones la procesan y devuelven el resultado al usuario](assets/img/ud3-funcionamiento-nube.png){ width="900" }
+  <figcaption>Cómo funciona la nube: la petición del usuario viaja por internet hasta el proveedor, se procesa en su centro de datos (servidores, almacenamiento y aplicaciones) y el resultado vuelve al dispositivo del usuario.</figcaption>
+</figure>
+
 El **NIST** (Instituto Nacional de Estándares y Tecnología de EE. UU.) define cinco características esenciales que debe cumplir un servicio para considerarse "en la nube":
 
 1. **Autoservicio bajo demanda**: el usuario puede contratar recursos (por ejemplo, un servidor) de forma automática, sin intervención humana del proveedor.
