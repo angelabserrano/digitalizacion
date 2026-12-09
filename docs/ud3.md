@@ -90,6 +90,29 @@ Una forma habitual de visualizar la diferencia es pensar en el nivel de "capas" 
 ??? note "Ver respuesta"
     **PaaS**: el proveedor aporta la infraestructura, el sistema operativo y el entorno de ejecución (bases de datos, lenguajes); el cliente solo gestiona su aplicación y sus datos. Con IaaS tendría que administrar el sistema operativo; con SaaS no podría desplegar código propio.
 
+### 3.1. Perfiles profesionales en cada nivel
+
+La expansión de la nube ha creado una fuerte demanda de profesionales especializados. Cada nivel de servicio se asocia a un perfil distinto, según la parte de la infraestructura con la que trabaja:
+
+| Nivel | Perfil profesional | Tareas típicas | Ciclo más relacionado |
+|---|---|---|---|
+| **IaaS** | Administración de sistemas y redes en la nube | Desplegar y configurar máquinas virtuales, redes virtuales y almacenamiento; supervisar el rendimiento, la seguridad, las copias y el coste | ASIR |
+| **PaaS** | Desarrollo de aplicaciones | Programar, desplegar y escalar aplicaciones web y móviles sobre la plataforma; usar bases de datos gestionadas; automatizar la integración y entrega continuas | DAW, DAM |
+| **SaaS** | Usuario profesional, administración y soporte de la aplicación | Usar aplicaciones empresariales (correo, ofimática, CRM, ERP); dar de alta usuarios y permisos; configurar la herramienta y formar al personal | Cualquier perfil; en informática, soporte y administración |
+
+A estos se suman perfiles **transversales** muy demandados: **arquitectura *cloud*** (diseñar qué servicios usar y cómo se conectan), **DevOps** (automatizar el despliegue y la operación), **seguridad en la nube** y **FinOps** (controlar y optimizar el gasto en la nube).
+
+!!! tip "Certificaciones profesionales"
+    Los grandes proveedores ofrecen itinerarios de certificación que aparecen con frecuencia como requisito en las ofertas de empleo. Empiezan por un nivel de entrada (por ejemplo, *AWS Certified Cloud Practitioner*, *Microsoft Azure Fundamentals AZ-900* o *Google Cloud Digital Leader*) y continúan con niveles de asociado y profesional, especializados en administración, desarrollo, arquitectura o seguridad. También existen certificaciones independientes de proveedor, como *CompTIA Cloud+*, y certificaciones de redes, como la *CCNA* de Cisco, muy valoradas para perfiles de infraestructura.
+
+!!! question "💡 Comprueba que lo has entendido"
+    Una empresa publica una oferta para alguien que configure las redes virtuales, las máquinas virtuales y las copias de seguridad de su infraestructura en Azure.
+
+    **¿A qué nivel de servicio corresponde ese puesto y qué ciclo formativo encaja mejor con él?**
+
+??? note "Ver respuesta"
+    Al nivel **IaaS**: se trabaja con la infraestructura (máquinas, redes, almacenamiento) sobre la que luego se instalan sistemas y aplicaciones. Es un perfil de **administración de sistemas y redes en la nube**, el más cercano a **ASIR**.
+
 ## 4. Modelos de despliegue
 
 Además del modelo de servicio, hay que distinguir **quién tiene acceso** a la infraestructura en la nube:
@@ -99,6 +122,39 @@ Además del modelo de servicio, hay que distinguir **quién tiene acceso** a la 
 - **Nube híbrida**: combina nube pública y privada, permitiendo mover cargas de trabajo entre ambas según necesidades de coste, rendimiento o normativa (por ejemplo, mantener los datos más sensibles en la nube privada y usar la nube pública para picos de demanda).
 - **Nube comunitaria**: infraestructura compartida por varias organizaciones con necesidades o requisitos comunes (por ejemplo, varios organismos públicos de una misma administración).
 
+### 4.1. Comparativa de los modelos de despliegue
+
+| | **Nube pública** | **Nube privada** | **Nube híbrida** |
+|---|---|---|---|
+| Infraestructura | Compartida entre muchos clientes (multiinquilino), propiedad del proveedor | Exclusiva de una organización, en sus instalaciones o en las de un tercero | Pública y privada conectadas entre sí |
+| Coste | Sin inversión inicial; pago por uso. Puede dispararse con un uso intensivo y constante | Inversión o cuota elevada; rentable con una carga alta y estable | Intermedio: lo estable en la privada, los picos en la pública |
+| Escalabilidad | Muy alta y casi inmediata | Limitada a la capacidad instalada | Alta: los picos se desbordan hacia la pública (*cloud bursting*) |
+| Control y personalización | Bajo: se configuran servicios, no el hardware | Máximo | Alto para las cargas críticas |
+| Seguridad y cumplimiento | Infraestructura muy protegida, pero el cliente debe configurar bien sus servicios y vigilar dónde se guardan los datos | Facilita cumplir normativas estrictas al controlarlo todo | Los datos sensibles se quedan en la parte privada |
+| Gestión | La hace el proveedor; el cliente se centra en sus servicios | Requiere personal técnico propio o contratado | La más compleja: integrar, conectar y proteger dos entornos |
+| Adecuada para | *Startups* y pymes, webs y aplicaciones con demanda variable, entornos de desarrollo y pruebas | Sectores regulados (banca, sanidad, administración), datos muy sensibles, grandes organizaciones con carga estable | Organizaciones con datos sensibles y demanda variable; migraciones progresivas a la nube |
+
+!!! tip "La nube pública no es insegura por definición"
+    Los grandes proveedores invierten en seguridad mucho más de lo que puede invertir la mayoría de las empresas, y muchas administraciones y bancos usan nube pública. La mayor parte de los incidentes no se deben a fallos del proveedor, sino a **errores de configuración del cliente** (véase el modelo de responsabilidad compartida, apartado 9). Lo que sí exige la nube pública es elegir bien el proveedor, la región donde se guardan los datos y las condiciones del contrato.
+
+### 4.2. El acuerdo de nivel de servicio (SLA)
+
+Al contratar un servicio en la nube, el **acuerdo de nivel de servicio (SLA, *Service Level Agreement*)** fija por escrito qué se compromete a cumplir el proveedor:
+
+- **Disponibilidad**: porcentaje de tiempo en que el servicio estará operativo. Las diferencias que parecen pequeñas son grandes: un 99,9 % mensual admite unos **43 minutos** de caída al mes; un 99,99 %, solo unos **4 minutos**.
+- **Soporte**: canales de atención y tiempos máximos de respuesta según la gravedad de la incidencia.
+- **Compensaciones**: qué recibe el cliente (normalmente, créditos o descuentos en la factura) si el proveedor incumple lo pactado.
+- Otros compromisos: rendimiento, ubicación de los datos, copias de seguridad, plazo para recuperar los datos al terminar el contrato.
+
+### 4.3. Uno o varios proveedores: multinube
+
+Una decisión importante es si contratar con **un único proveedor** o con **varios**. Se habla de **multinube (*multicloud*)** cuando una organización usa a la vez servicios de varios proveedores de nube pública (por ejemplo, el correo y la ofimática en uno, los servidores en otro y los servicios de IA en un tercero).
+
+- **Ventajas**: reduce la dependencia de un solo proveedor (*vendor lock-in*, apartado 6), permite elegir el mejor servicio o precio para cada necesidad y da resiliencia si un proveedor sufre una caída.
+- **Inconvenientes**: más complejidad en la gestión, la seguridad, la facturación y la integración, y necesidad de personal que conozca varias plataformas.
+
+No hay que confundirla con la nube híbrida: la **híbrida** combina nube **pública y privada**; la **multinube** combina **varias nubes públicas**. Ambas pueden darse a la vez.
+
 !!! question "💡 Comprueba que lo has entendido"
     Un hospital quiere guardar las historias clínicas en infraestructura de uso exclusivo y bajo su control, pero usar servidores de un gran proveedor para absorber los picos de la web de cita previa.
 
@@ -106,6 +162,14 @@ Además del modelo de servicio, hay que distinguir **quién tiene acceso** a la 
 
 ??? note "Ver respuesta"
     **Nube híbrida**: combina una **nube privada** (datos sensibles bajo control exclusivo) con una **nube pública** (picos de demanda de la web), moviendo cargas entre ambas según coste, rendimiento o normativa.
+
+!!! question "💡 Comprueba que lo has entendido"
+    Una tienda en línea recibe un correo de su proveedor: «Este mes el servicio estuvo caído 2 horas; su SLA garantiza un 99,9 % de disponibilidad mensual».
+
+    **¿Se ha cumplido el SLA? ¿Qué puede reclamar la tienda?**
+
+??? note "Ver respuesta"
+    **No**: un 99,9 % mensual admite unos 43 minutos de caída, y ha habido 120. La tienda puede reclamar la **compensación** que fije el SLA, normalmente créditos o un descuento en la factura.
 
 ## 5. Principales proveedores y soberanía digital
 
@@ -171,7 +235,18 @@ No sustituye a la nube, la **complementa**: el *edge* se encarga de la respuesta
 
 **Desventajas del edge**: menor capacidad de proceso y almacenamiento, mantenimiento y actualización más difíciles (muchos equipos repartidos) y necesidad de proteger físicamente los nodos.
 
-Ejemplos: un vehículo autónomo que decide frenar sin consultar a un servidor; una cámara que reconoce una matrícula en local y solo sube el texto; una línea de producción que ajusta una máquina al instante.
+**Situaciones reales donde se aplica el *edge*:**
+
+| Sector | Ejemplo | Por qué en el borde |
+|---|---|---|
+| Automoción | Asistentes a la conducción: aviso de salida de carril, frenada automática de emergencia; vehículo autónomo | Hay que decidir en milisegundos y no se puede depender de la cobertura |
+| Industria | Una cámara de visión artificial descarta piezas defectuosas en la línea; un autómata corrige la posición de un brazo robótico | Tiempo real; enviar vídeo continuo a la nube saturaría la red |
+| Sanidad | Dispositivos médicos que monitorizan en casa a pacientes crónicos, analizan sus constantes y avisan solo ante anomalías | Respuesta inmediata y menos datos de salud saliendo del dispositivo |
+| Comercio | Cámaras y sensores en tienda que miden la afluencia, detectan estanterías vacías o permiten cobrar sin cajero | Gran volumen de vídeo procesado en la tienda; a la nube solo suben recuentos y alertas |
+| Energía | Contadores inteligentes y equipos de las subestaciones que equilibran la red y aíslan averías | Reacción local inmediata y gestión más eficiente y sostenible de la red |
+| Seguridad | Una cámara reconoce una matrícula en local y solo sube el texto | Ahorro de ancho de banda y más privacidad |
+
+El **5G** (véase UD2) refuerza este modelo: su baja latencia permite que los operadores ofrezcan capacidad de cómputo en su propia red, muy cerca de las antenas (*multi-access edge computing*, MEC), sin que el dato tenga que viajar hasta un centro de datos lejano.
 
 ### 7.2. Fog computing y mist computing
 
@@ -180,7 +255,24 @@ Entre el *edge* y la nube pueden existir **capas intermedias** que reparten el p
 - **Fog computing (computación en la niebla)**: capa intermedia formada por nodos con cierta capacidad (pasarelas IoT, routers, pequeños servidores) situados en la **red local o de área**, entre los dispositivos y la nube. Agregan y preprocesan los datos de muchos dispositivos antes de decidir qué se resuelve localmente y qué sube a la nube. Zona de aplicación: una fábrica, un edificio, una subestación eléctrica, una *smart city* por barrios.
 - **Mist computing (computación en la bruma)**: lleva el procesamiento **al extremo mismo de la red**, a los microcontroladores y sensores más simples. Realiza tareas mínimas (filtrar una lectura, disparar una alarma local) con muy poco consumo. Zona de aplicación: el propio nodo sensor, redes de sensores alimentadas por batería.
 
+!!! tip "Origen del término *fog*"
+    *Fog* significa «niebla» en inglés: una nube pegada al suelo, es decir, cerca de donde se generan los datos. El término lo popularizó **Cisco** en 2012, que lo definió como una extensión de la nube hacia el borde de la red: cualquier dispositivo con capacidad de cómputo, almacenamiento y conexión a la red puede actuar como nodo *fog*.
+
+**Casos de aplicación del *fog computing*:**
+
+- ***Smart city* y tráfico**: un nodo en cada distrito reúne los datos de semáforos, cámaras y sensores de los cruces, ajusta los ciclos de los semáforos al momento y avisa a emergencias si detecta un accidente. A la nube solo suben estadísticas para la planificación.
+- **E-salud en un hospital**: un servidor de planta reúne las constantes que envían los monitores y *wearables* de todos los pacientes, detecta valores fuera de rango y avisa al personal sanitario sin esperar a la nube.
+- **Videovigilancia**: en un centro comercial, un servidor local analiza las imágenes de decenas de cámaras y solo envía alertas o los fragmentos relevantes, no horas de vídeo.
+
+**Casos de aplicación del *mist computing*:**
+
+- **Termostato doméstico**: su microcontrolador aplica reglas programadas (encender la calefacción a las 20:00 los días laborables si la temperatura baja de 19 °C) sin consultar a ningún servidor.
+- **Detectores de fugas de agua, gas o humo**: disparan la alarma local en cuanto detectan el problema y solo después notifican a la aplicación.
+- **Sensores agrícolas con batería**: miden la humedad del suelo y solo transmiten cuando el valor cambia de forma significativa, para que la batería dure años.
+
 Visto en conjunto se forma un **continuo**: *mist* (sensor) → *edge* (dispositivo o pasarela) → *fog* (red local) → *cloud* (centro de datos). Cada capa asume la parte del trabajo para la que es más eficiente: cuanto más cerca del dato, menor latencia y menor consumo de red; cuanto más cerca de la nube, más capacidad y más visión global.
+
+Las capas no son excluyentes y suelen convivir en un mismo sistema. En una *smart city*, por ejemplo, el sensor de una plaza de aparcamiento que solo avisa al cambiar de libre a ocupada es *mist*; la cámara de un cruce que cuenta vehículos es *edge*; el nodo que coordina los semáforos de un distrito es *fog*, y la plataforma municipal que analiza la movilidad de toda la ciudad durante años está en la *cloud*.
 
 !!! question "💡 Comprueba que lo has entendido"
     Clasifica cada caso como *edge*, *fog*, *mist* o *cloud*:
@@ -232,7 +324,51 @@ Aspectos normativos relevantes en el contexto europeo y español:
 ??? note "Ver respuesta"
     Del **cliente**. El proveedor responde de la seguridad *de* la nube (infraestructura física, red, virtualización); la **configuración de los servicios y la gestión de accesos** son seguridad *en* la nube, responsabilidad del cliente. Una mala configuración es el fallo más habitual.
 
-## 10. Sostenibilidad y eficiencia de los centros de datos
+## 10. Los centros de datos
+
+La nube no es algo etéreo: todos sus servicios se ejecutan en **centros de datos (*data centers*)**, edificios llenos de equipos informáticos que funcionan las 24 horas del día.
+
+### 10.1. Qué es un centro de datos y dónde se ubica
+
+Un **centro de datos** es una instalación diseñada para alojar y mantener en funcionamiento continuo una gran cantidad de equipos informáticos. Sus elementos principales son:
+
+- **Equipos informáticos**: servidores, sistemas de almacenamiento y equipos de red, montados en armarios normalizados (*racks*) alineados en pasillos.
+- **Alimentación eléctrica redundante**: varias acometidas, sistemas de alimentación ininterrumpida (SAI) y generadores, para que un corte de luz no detenga el servicio.
+- **Refrigeración**: los equipos generan mucho calor y deben mantenerse a temperatura y humedad controladas.
+- **Conectividad**: varias conexiones de fibra de distintos operadores, para que el fallo de una no deje el centro aislado.
+- **Seguridad física**: control de accesos, vigilancia, detección y extinción de incendios.
+
+Los grandes proveedores organizan sus centros de datos en **regiones** (zonas geográficas, como «Madrid» o «Fráncfort») y, dentro de cada región, en **zonas de disponibilidad**: centros de datos independientes, separados unos kilómetros y con alimentación y red propias, de modo que un incendio o una avería en uno no afecte a los demás. El cliente elige en qué región se guardan sus datos; los tres grandes proveedores ya tienen regiones en España.
+
+Para decidir dónde construir un centro de datos se valoran la **energía** (precio y disponibilidad de renovables), el **clima** (cuanto más frío, menos gasto en refrigeración), la **conectividad**, el **riesgo de desastres naturales**, la **cercanía a los usuarios** (menos latencia) y la **legislación** del país (véase la soberanía digital, apartado 5). Por seguridad física, los proveedores suelen indicar la región, pero no la dirección exacta de cada edificio.
+
+!!! question "💡 Comprueba que lo has entendido"
+    Una empresa de Valencia va a contratar servidores en la nube para una aplicación con datos personales de clientes españoles. El proveedor le ofrece las regiones de Madrid, Irlanda y Virginia (EE. UU.).
+
+    **¿Qué región le recomendarías y por qué? ¿Para qué le sirven las zonas de disponibilidad?**
+
+??? note "Ver respuesta"
+    **Madrid**: es la más cercana a sus usuarios (menor latencia) y mantiene los datos en España, lo que simplifica el cumplimiento del RGPD y responde a la soberanía digital. Irlanda también está en la UE, pero más lejos; Virginia queda fuera de la UE. Repartir los servidores entre varias **zonas de disponibilidad** de la región permite que la aplicación siga funcionando si falla uno de los centros de datos.
+
+### 10.2. Refrigeración y ubicaciones singulares
+
+Los servidores no se apagan nunca y el calor es su enemigo: acorta su vida útil y provoca averías. Por eso una parte importante de la energía de un centro de datos se dedica a refrigerarlo. Entre las técnicas habituales están organizar los *racks* en **pasillos fríos y calientes** para no mezclar el aire, el **enfriamiento gratuito (*free cooling*)** con aire o agua del exterior cuando el clima lo permite y la **refrigeración líquida**, que lleva el líquido refrigerante hasta los propios componentes.
+
+Esta necesidad ha llevado a buscar ubicaciones singulares:
+
+- **Climas fríos**: Meta construyó en 2013 un centro de datos en Luleå (Suecia), muy cerca del Círculo Polar Ártico, que se refrigera en gran parte con el aire exterior y se alimenta de energía hidroeléctrica.
+- **Bajo el mar: el Project Natick de Microsoft**. Tras un primer prototipo frente a la costa de California (2015), en 2018 Microsoft sumergió frente a las islas Orcadas (Escocia) un contenedor hermético de 12 metros con **864 servidores**. Al sacarlo en 2020, la tasa de averías había sido aproximadamente **una octava parte** de la de un centro de datos equivalente en tierra, gracias a la atmósfera de nitrógeno, sin humedad y sin personas manipulando los equipos.
+
+| Ventajas de un centro de datos submarino | Inconvenientes |
+|---|---|
+| Refrigeración gratuita con el agua del mar | Las averías no se pueden reparar: hay que sacar el contenedor a la superficie |
+| Cerca de las costas, donde vive gran parte de la población (menos latencia) | Llevar la electricidad y la conexión de red exige cables submarinos costosos |
+| Despliegue rápido de una unidad prefabricada | Posible impacto ambiental (calentamiento local del agua) y permisos complejos |
+| Posibilidad de alimentarse con energías renovables marinas (eólica marina, corrientes) | Las renovables marinas son intermitentes y necesitan una fuente de respaldo |
+
+Microsoft no llegó a comercializar los centros submarinos: en 2024 confirmó que el proyecto no continuaría, aunque aprovechó lo aprendido sobre fiabilidad y refrigeración en sus centros de datos en tierra.
+
+### 10.3. Sostenibilidad y eficiencia
 
 Como se avanzó en la UD1, los centros de datos que sostienen la nube consumen cantidades muy significativas de electricidad y, en muchos casos, de agua para refrigeración. Los grandes proveedores de nube compiten actualmente por mejorar su eficiencia energética, mediante indicadores como el **PUE (*Power Usage Effectiveness*)**, que mide la relación entre la energía total consumida por un centro de datos y la que realmente utilizan sus equipos informáticos (cuanto más próximo a 1, más eficiente es el centro de datos), así como mediante el uso de energías renovables y la ubicación de centros de datos en climas fríos que reducen la necesidad de refrigeración activa.
 
@@ -317,3 +453,18 @@ Para cada escenario, decide en qué capa se procesarían los datos y justifícal
 
 ??? question "13. ¿Qué diferencia hay entre *fog* y *mist computing*?"
     El *fog computing* es una capa intermedia en la red local o de área (pasarelas, routers, pequeños servidores) que agrega y preprocesa los datos de muchos dispositivos antes de decidir qué sube a la nube. El *mist computing* lleva el procesamiento al extremo mismo de la red, a los microcontroladores y sensores más simples, para tareas mínimas y de muy bajo consumo.
+
+??? question "14. ¿Qué perfil profesional se asocia a cada nivel de servicio (IaaS, PaaS y SaaS)?"
+    **IaaS**: administración de sistemas y redes en la nube (más cercano a ASIR). **PaaS**: desarrollo de aplicaciones (DAW y DAM). **SaaS**: usuarios profesionales y personal que administra la aplicación y da soporte.
+
+??? question "15. ¿Qué es un SLA y qué suele incluir?"
+    El acuerdo de nivel de servicio (*Service Level Agreement*): el compromiso escrito del proveedor sobre la **disponibilidad** del servicio (por ejemplo, 99,9 %), el **soporte** y sus tiempos de respuesta, y las **compensaciones** si no se cumple.
+
+??? question "16. ¿Qué diferencia hay entre nube híbrida y multinube?"
+    La nube **híbrida** combina nube pública y privada. La **multinube** usa a la vez servicios de **varios proveedores de nube pública**, sobre todo para reducir la dependencia de uno solo. Pueden darse a la vez.
+
+??? question "17. ¿Qué son las regiones y las zonas de disponibilidad de un proveedor de nube?"
+    Una **región** es la zona geográfica donde el proveedor tiene sus centros de datos y donde el cliente elige guardar sus datos. Las **zonas de disponibilidad** son centros de datos independientes dentro de una región, con alimentación y red propias, para que la avería de uno no detenga el servicio.
+
+??? question "18. Cita una ventaja y un inconveniente de los centros de datos submarinos como el Project Natick."
+    **Ventaja**: refrigeración gratuita con el agua del mar (y menos averías, o cercanía a la población costera). **Inconveniente**: no se pueden reparar sin sacarlos a la superficie (o el coste de los cables de energía y red, o el posible impacto ambiental).
