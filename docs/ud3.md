@@ -564,8 +564,8 @@ Elige un proveedor (Google Cloud, AWS o Microsoft Azure) y busca en su web el ma
 ## Mapa conceptual
 
 <figure markdown="span">
-  ![Mapa conceptual de la Unidad 3: la computación en la nube y sus tres ramas —concepto y niveles, funciones y uso en la empresa, y arquitecturas y retos](assets/img/ud3-mapa-conceptual.png){ width="960" }
-  <figcaption>Síntesis de la unidad: la computación en la nube se aborda desde su <strong>concepto y niveles</strong> (definición, características del NIST, modelos de servicio IaaS/PaaS/SaaS y modelos de despliegue), sus <strong>funciones y uso en la empresa</strong> (procesar y almacenar datos, ejecutar aplicaciones, trabajo colaborativo, ventajas e inconvenientes y copias de seguridad) y sus <strong>arquitecturas y retos</strong> (del *cloud* al *edge*, *fog* y *mist*; seguridad y responsabilidad compartida; soberanía digital y sostenibilidad).</figcaption>
+  ![Mapa conceptual de la Unidad 3: la computación en la nube y sus tres ramas —concepto y niveles, uso en la empresa, y arquitecturas y retos](assets/img/ud3-mapa-conceptual.svg){ width="960" }
+  <figcaption>Síntesis de la unidad: la computación en la nube se aborda desde su <strong>concepto y niveles</strong> (definición, NIST e historia; IaaS, PaaS y SaaS con sus perfiles profesionales; modelos de despliegue; SLA y multinube), su <strong>uso en la empresa</strong> (funciones y trabajo en la nube; proveedores, residencia de datos, jurisdicción y soberanía digital; ventajas e inconvenientes; copias de seguridad) y sus <strong>arquitecturas y retos</strong> (del <em>cloud</em> al <em>edge</em>, <em>fog</em> y <em>mist</em>; seguridad y responsabilidad compartida; centros de datos; sostenibilidad y nube verde).</figcaption>
 </figure>
 
 ## Autoevaluación
