@@ -1,0 +1,1596 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Apuntes del módulo Digitalización aplicada a los sectores productivos — ciclos formativos de grado superior de la familia de Informática y Comunicaciones">
+      
+      
+        <meta name="author" content="Angela B. Serrano">
+      
+      
+        <link rel="canonical" href="https://angelabserrano.github.io/digitalizacion/ud3/">
+      
+      
+        <link rel="prev" href="../ud2/">
+      
+      
+        <link rel="next" href="../ud4/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>UD3. La nube - Digitalización aplicada a los sectores productivos</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ud3-la-nube" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Digitalización aplicada a los sectores productivos" class="md-header__button md-logo" aria-label="Digitalización aplicada a los sectores productivos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Digitalización aplicada a los sectores productivos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              UD3. La nube
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="deep-orange"  aria-label="Modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="orange" data-md-color-accent="deep-orange"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Digitalización aplicada a los sectores productivos" class="md-nav__button md-logo" aria-label="Digitalización aplicada a los sectores productivos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Digitalización aplicada a los sectores productivos
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ud1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD1. Digitalización de los sectores productivos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ud2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD2. Tecnologías digitales habilitadoras
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD3. La nube
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD3. La nube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-que-es-la-computacion-en-la-nube" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Qué es la computación en la nube
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-funciones-y-posibilidades-de-la-nube" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Funciones y posibilidades de la nube
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-modelos-de-servicio-iaas-paas-y-saas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Modelos de servicio: IaaS, PaaS y SaaS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-modelos-de-despliegue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Modelos de despliegue
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-principales-proveedores-y-soberania-digital" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Principales proveedores y soberanía digital
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-ventajas-e-inconvenientes-de-migrar-a-la-nube" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Ventajas e inconvenientes de migrar a la nube
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-del-cloud-al-edge-edge-computing-fog-y-mist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Del cloud al edge: edge computing, fog y mist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-almacenamiento-y-copias-de-seguridad-en-la-nube" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Almacenamiento y copias de seguridad en la nube
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-seguridad-privacidad-y-cumplimiento-normativo-en-la-nube" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Seguridad, privacidad y cumplimiento normativo en la nube
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-los-centros-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Los centros de datos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#actividades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividades
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enlaces-web-de-interes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enlaces web de interés
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mapa-conceptual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mapa conceptual
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autoevaluación
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ud4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD4. Aplicación de la inteligencia artificial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ud5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD5. Análisis de datos y ciberseguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ud6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD6. Proyecto de transformación digital
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="ud3-la-nube">UD3. La nube<a class="headerlink" href="#ud3-la-nube" title="Permanent link">&para;</a></h1>
+<p><a href="../"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg></span> Volver al índice de todas las unidades</a></p>
+<div class="admonition abstract">
+<p class="admonition-title">Resultado de aprendizaje</p>
+<p><strong>RA3.</strong> Identifica sistemas basados en <em>cloud</em>/nube y su influencia en el desarrollo de los sistemas digitales.</p>
+</div>
+<h2 id="1-que-es-la-computacion-en-la-nube">1. Qué es la computación en la nube<a class="headerlink" href="#1-que-es-la-computacion-en-la-nube" title="Permanent link">&para;</a></h2>
+<p>La <strong>computación en la nube (<em>cloud computing</em>)</strong> es un modelo que permite acceder bajo demanda, a través de internet, a recursos informáticos compartidos (servidores, almacenamiento, bases de datos, redes, software) sin necesidad de que el usuario los posea ni los administre físicamente.</p>
+<figure>
+  <img alt="Esquema del funcionamiento de la nube: el usuario accede desde su dispositivo (PC, tableta o móvil), se conecta a través de internet con el proveedor de servicios en la nube (AWS, Microsoft Azure, Google Cloud...), que dirige la petición a su centro de datos, donde servidores, almacenamiento y aplicaciones la procesan y devuelven el resultado al usuario" src="../assets/img/ud3-funcionamiento-nube.png" width="900" />
+<br />
+<figcaption>Cómo funciona la nube: la petición del usuario viaja por internet hasta el proveedor, se procesa en su centro de datos (servidores, almacenamiento y aplicaciones) y el resultado vuelve al dispositivo del usuario.</figcaption>
+</figure>
+<p>El <strong>NIST</strong> (Instituto Nacional de Estándares y Tecnología de EE. UU.) define cinco características esenciales que debe cumplir un servicio para considerarse "en la nube":</p>
+<ol>
+<li><strong>Autoservicio bajo demanda</strong>: el usuario puede contratar recursos (por ejemplo, un servidor) de forma automática, sin intervención humana del proveedor.</li>
+<li><strong>Acceso amplio a la red</strong>: los servicios son accesibles desde cualquier dispositivo con conexión a internet.</li>
+<li><strong>Recursos compartidos (<em>pooling</em>)</strong>: el proveedor sirve a múltiples clientes desde una misma infraestructura física, asignando recursos de forma dinámica según la demanda (multiarrendamiento o <em>multi-tenant</em>).</li>
+<li><strong>Elasticidad rápida</strong>: los recursos pueden aumentar o reducirse de forma ágil según las necesidades, dando la sensación de capacidad ilimitada.</li>
+<li><strong>Servicio medido</strong>: el uso de los recursos se monitoriza y se factura según el consumo real (pago por uso).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">La nube no es "el ordenador de otro" sin más</p>
+<p>Es cierto que, en último término, la nube consiste en centros de datos con servidores físicos gestionados por un proveedor. Pero lo que la caracteriza no es solo "que esté en otro sitio", sino el modelo de <strong>autoservicio, elasticidad y pago por uso</strong> que la distingue de simplemente alquilar un servidor físico dedicado.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una empresa alquila un servidor físico dedicado a un proveedor: tiene que pedirlo por teléfono, tarda dos días en estar listo y paga una cuota fija mensual lo use o no.</p>
+<p><strong>¿Cumple las cinco características de computación en la nube del NIST? Justifícalo.</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>No. Fallan el <strong>autoservicio bajo demanda</strong> (hay que pedirlo por teléfono y esperar), la <strong>elasticidad rápida</strong> (no escala de forma ágil) y el <strong>servicio medido / pago por uso</strong> (cuota fija). Es alquilar hardware, no computación en la nube.</p>
+</details>
+<h3 id="11-breve-historia-de-la-nube">1.1. Breve historia de la nube<a class="headerlink" href="#11-breve-historia-de-la-nube" title="Permanent link">&para;</a></h3>
+<p>La idea de la nube es mucho más antigua que la palabra:</p>
+<table>
+<thead>
+<tr>
+<th>Año</th>
+<th>Hito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1961</td>
+<td><strong>John McCarthy</strong>, pionero de la inteligencia artificial, plantea en el MIT que la informática podría llegar a ofrecerse como un <strong>servicio público</strong>, igual que el agua, la electricidad o el teléfono.</td>
+</tr>
+<tr>
+<td>Años 60-70</td>
+<td>Los grandes ordenadores (<em>mainframes</em>) se usan en <strong>tiempo compartido</strong>: muchos usuarios trabajan a la vez, desde terminales, con un único equipo central.</td>
+</tr>
+<tr>
+<td>1999</td>
+<td><strong>Salesforce</strong> ofrece su gestor de clientes (CRM) a través del navegador, sin instalar nada: es el origen del <strong>SaaS</strong>.</td>
+</tr>
+<tr>
+<td>2006</td>
+<td><strong>Amazon Web Services</strong> lanza S3 (almacenamiento) y EC2 (servidores virtuales), que se alquilan por horas: nace el <strong>IaaS</strong> moderno. Ese mismo año se populariza el término <em>cloud computing</em>.</td>
+</tr>
+<tr>
+<td>2008</td>
+<td><strong>Google App Engine</strong> permite publicar aplicaciones sin gestionar servidores: uno de los primeros <strong>PaaS</strong>. Dropbox lleva el almacenamiento en la nube al gran público.</td>
+</tr>
+<tr>
+<td>2009-2010</td>
+<td>Se suman nuevos grandes proveedores: <strong>Alibaba Cloud</strong> (2009) y <strong>Microsoft Azure</strong> (2010); después, IBM y Oracle.</td>
+</tr>
+<tr>
+<td>2011</td>
+<td>El <strong>NIST</strong> publica la definición de computación en la nube vista en el apartado 1. Llegan Office 365 (2011) y Google Drive (2012).</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>La pandemia de COVID-19 dispara el teletrabajo, la formación en línea y la videoconferencia, y con ellos el uso de la nube.</td>
+</tr>
+<tr>
+<td>Década de 2020</td>
+<td>La <strong>IA generativa</strong> se ofrece principalmente desde la nube, y crece el debate sobre la <strong>soberanía digital</strong> en Europa (apartado 5).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-funciones-y-posibilidades-de-la-nube">2. Funciones y posibilidades de la nube<a class="headerlink" href="#2-funciones-y-posibilidades-de-la-nube" title="Permanent link">&para;</a></h2>
+<p>Más allá de <em>dónde</em> están los recursos, conviene saber <strong>para qué</strong> se usa la nube.</p>
+<h3 id="21-funciones-principales">2.1. Funciones principales<a class="headerlink" href="#21-funciones-principales" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Almacenamiento e intercambio de información</strong>: guardar archivos y datos y compartirlos entre personas, sedes o aplicaciones (Drive, OneDrive, repositorios de datos).</li>
+<li><strong>Procesamiento de datos</strong>: ejecutar cálculos intensivos bajo demanda —análisis de <em>big data</em>, entrenamiento de modelos de IA, procesado de vídeo— sin comprar servidores.</li>
+<li><strong>Ejecución de aplicaciones</strong>: alojar y servir aplicaciones web, APIs y servicios a los que se accede desde cualquier dispositivo.</li>
+<li><strong>Bases de datos gestionadas</strong>: almacenar y consultar datos estructurados sin administrar el motor de base de datos.</li>
+<li><strong>Copia de seguridad y recuperación ante desastres</strong>: mantener copias externas y poder restaurar el servicio si falla la infraestructura local (véase apartado 8).</li>
+<li><strong>Plataforma de desarrollo y despliegue</strong>: entornos donde programar, probar y publicar software (integración y entrega continuas).</li>
+<li><strong>Servicios avanzados "as a service"</strong>: IA, analítica, IoT o mensajería listos para integrar en las aplicaciones.</li>
+</ul>
+<p>En los <strong>sistemas conectados (IoT)</strong>, la nube es habitualmente el lugar donde se reciben, almacenan y analizan los datos de los sensores, y desde donde se envían órdenes a los actuadores (véase UD2).</p>
+<h3 id="22-el-trabajo-en-la-nube">2.2. El trabajo en la nube<a class="headerlink" href="#22-el-trabajo-en-la-nube" title="Permanent link">&para;</a></h3>
+<p>La nube ha cambiado la forma de trabajar en las organizaciones:</p>
+<ul>
+<li><strong>Colaboración en tiempo real</strong>: varias personas editan a la vez un mismo documento, hoja de cálculo o presentación, con historial de versiones.</li>
+<li><strong>Acceso multidispositivo y multisede</strong>: se trabaja con la misma información desde el ordenador de la oficina, el portátil de casa o el móvil.</li>
+<li><strong>Teletrabajo y equipos distribuidos</strong>: la nube proporciona el escritorio, las aplicaciones y los datos allí donde haya conexión.</li>
+<li><strong>Escritorio como servicio (DaaS) y aplicaciones virtualizadas</strong>: el puesto de trabajo se ejecuta en la nube y el dispositivo local actúa solo como terminal.</li>
+<li><strong>Entornos de desarrollo y pruebas</strong> que se crean y se destruyen en minutos, sin montar servidores físicos.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una asesoría con tres oficinas quiere que su personal edite los mismos expedientes a la vez, acceda a ellos desde casa y no dependa de un servidor físico en una de las sedes.</p>
+<p><strong>Cita dos funciones o posibilidades de la nube que respondan a esta necesidad.</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>Por ejemplo: <strong>colaboración en tiempo real</strong> sobre los mismos documentos con control de versiones; <strong>acceso multidispositivo y multisede</strong> a la información; <strong>almacenamiento e intercambio de información</strong> centralizado en la nube en lugar de en un servidor local; y, si procede, <strong>escritorio como servicio (DaaS)</strong> para trabajar desde casa.</p>
+</details>
+<h2 id="3-modelos-de-servicio-iaas-paas-y-saas">3. Modelos de servicio: IaaS, PaaS y SaaS<a class="headerlink" href="#3-modelos-de-servicio-iaas-paas-y-saas" title="Permanent link">&para;</a></h2>
+<p>Según qué capa de la infraestructura gestiona el proveedor y cuál gestiona el cliente, se distinguen tres modelos principales:</p>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Qué proporciona el proveedor</th>
+<th>Qué gestiona el cliente</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IaaS</strong> (<em>Infrastructure as a Service</em>)</td>
+<td>Servidores virtuales, almacenamiento, redes</td>
+<td>Sistema operativo, middleware, aplicaciones y datos</td>
+<td>Una máquina virtual en Amazon EC2 o Azure Virtual Machines</td>
+</tr>
+<tr>
+<td><strong>PaaS</strong> (<em>Platform as a Service</em>)</td>
+<td>Infraestructura + sistema operativo + entorno de ejecución (bases de datos, lenguajes de programación)</td>
+<td>Solo la aplicación y los datos que despliega sobre esa plataforma</td>
+<td>Google App Engine, Azure App Service</td>
+</tr>
+<tr>
+<td><strong>SaaS</strong> (<em>Software as a Service</em>)</td>
+<td>Aplicación completa, lista para usar</td>
+<td>Solo su configuración y sus datos</td>
+<td>Gmail, Microsoft 365, Google Workspace</td>
+</tr>
+</tbody>
+</table>
+<p>Una forma habitual de visualizar la diferencia es pensar en el nivel de "capas" que gestiona cada uno: en un centro de datos propio (<em>on-premise</em>), la organización gestiona absolutamente todo (desde el edificio y la electricidad hasta la aplicación); a medida que se avanza de IaaS a PaaS y a SaaS, el proveedor va asumiendo más capas y el cliente se puede centrar cada vez más en su negocio y menos en la infraestructura técnica.</p>
+<figure>
+  <img alt="Matriz de capas gestionadas por el cliente y por el proveedor en on-premise, IaaS, PaaS y SaaS" src="../assets/img/ud3-iaas-paas-saas.svg" width="720" />
+<br />
+<figcaption>Al pasar de on-premise a IaaS, PaaS y SaaS, el proveedor asume cada vez más capas (naranja sólido) y el cliente gestiona menos (naranja claro).</figcaption>
+</figure>
+<div class="admonition reto">
+<p class="admonition-title">Reto: clasifica estos servicios</p>
+<p>Clasifica cada uno de estos servicios como IaaS, PaaS o SaaS, y justifica tu respuesta: Dropbox, una máquina virtual alquilada en la que instalas tu propio sistema operativo, un servicio que te permite subir el código de tu aplicación web sin preocuparte del servidor donde se ejecuta, Netflix.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Un equipo de desarrollo quiere publicar una aplicación web y no quiere ocuparse de instalar ni actualizar el sistema operativo ni el motor de base de datos, pero sí necesita desplegar su propio código.</p>
+<p><strong>¿Qué modelo de servicio le conviene: IaaS, PaaS o SaaS?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p><strong>PaaS</strong>: el proveedor aporta la infraestructura, el sistema operativo y el entorno de ejecución (bases de datos, lenguajes); el cliente solo gestiona su aplicación y sus datos. Con IaaS tendría que administrar el sistema operativo; con SaaS no podría desplegar código propio.</p>
+</details>
+<h3 id="31-perfiles-profesionales-en-cada-nivel">3.1. Perfiles profesionales en cada nivel<a class="headerlink" href="#31-perfiles-profesionales-en-cada-nivel" title="Permanent link">&para;</a></h3>
+<p>La expansión de la nube ha creado una fuerte demanda de profesionales especializados. Cada nivel de servicio se asocia a un perfil distinto, según la parte de la infraestructura con la que trabaja:</p>
+<table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Perfil profesional</th>
+<th>Tareas típicas</th>
+<th>Ciclo más relacionado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IaaS</strong></td>
+<td>Administración de sistemas y redes en la nube</td>
+<td>Desplegar y configurar máquinas virtuales, redes virtuales y almacenamiento; supervisar el rendimiento, la seguridad, las copias y el coste</td>
+<td>ASIR</td>
+</tr>
+<tr>
+<td><strong>PaaS</strong></td>
+<td>Desarrollo de aplicaciones</td>
+<td>Programar, desplegar y escalar aplicaciones web y móviles sobre la plataforma; usar bases de datos gestionadas; automatizar la integración y entrega continuas</td>
+<td>DAW, DAM</td>
+</tr>
+<tr>
+<td><strong>SaaS</strong></td>
+<td>Usuario profesional, administración y soporte de la aplicación</td>
+<td>Usar aplicaciones empresariales (correo, ofimática, CRM, ERP); dar de alta usuarios y permisos; configurar la herramienta y formar al personal</td>
+<td>Cualquier perfil; en informática, soporte y administración</td>
+</tr>
+</tbody>
+</table>
+<p>A estos se suman perfiles <strong>transversales</strong> muy demandados: <strong>arquitectura <em>cloud</em></strong> (diseñar qué servicios usar y cómo se conectan), <strong>DevOps</strong> (automatizar el despliegue y la operación), <strong>seguridad en la nube</strong> y <strong>FinOps</strong> (controlar y optimizar el gasto en la nube).</p>
+<div class="admonition tip">
+<p class="admonition-title">Certificaciones profesionales</p>
+<p>Los grandes proveedores ofrecen itinerarios de certificación que aparecen con frecuencia como requisito en las ofertas de empleo. Empiezan por un nivel de entrada (por ejemplo, <em>AWS Certified Cloud Practitioner</em>, <em>Microsoft Azure Fundamentals AZ-900</em> o <em>Google Cloud Digital Leader</em>) y continúan con niveles de asociado y profesional, especializados en administración, desarrollo, arquitectura o seguridad. También existen certificaciones independientes de proveedor, como <em>CompTIA Cloud+</em>, y certificaciones de redes, como la <em>CCNA</em> de Cisco, muy valoradas para perfiles de infraestructura.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una empresa publica una oferta para alguien que configure las redes virtuales, las máquinas virtuales y las copias de seguridad de su infraestructura en Azure.</p>
+<p><strong>¿A qué nivel de servicio corresponde ese puesto y qué ciclo formativo encaja mejor con él?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>Al nivel <strong>IaaS</strong>: se trabaja con la infraestructura (máquinas, redes, almacenamiento) sobre la que luego se instalan sistemas y aplicaciones. Es un perfil de <strong>administración de sistemas y redes en la nube</strong>, el más cercano a <strong>ASIR</strong>.</p>
+</details>
+<h2 id="4-modelos-de-despliegue">4. Modelos de despliegue<a class="headerlink" href="#4-modelos-de-despliegue" title="Permanent link">&para;</a></h2>
+<p>Además del modelo de servicio, hay que distinguir <strong>quién tiene acceso</strong> a la infraestructura en la nube:</p>
+<ul>
+<li><strong>Nube pública</strong>: infraestructura compartida por múltiples clientes, gestionada por un proveedor externo (AWS, Azure, Google Cloud). Es la opción más económica y flexible, pero implica menos control directo sobre la infraestructura física.</li>
+<li><strong>Nube privada</strong>: infraestructura de uso exclusivo de una única organización, ya sea alojada en sus propias instalaciones o gestionada por un tercero en exclusiva. Ofrece más control y personalización, a cambio de mayor coste e implicación técnica.</li>
+<li><strong>Nube híbrida</strong>: combina nube pública y privada, permitiendo mover cargas de trabajo entre ambas según necesidades de coste, rendimiento o normativa (por ejemplo, mantener los datos más sensibles en la nube privada y usar la nube pública para picos de demanda).</li>
+<li><strong>Nube comunitaria</strong>: infraestructura compartida por varias organizaciones con necesidades o requisitos comunes (por ejemplo, varios organismos públicos de una misma administración).</li>
+</ul>
+<h3 id="41-comparativa-de-los-modelos-de-despliegue">4.1. Comparativa de los modelos de despliegue<a class="headerlink" href="#41-comparativa-de-los-modelos-de-despliegue" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Nube pública</strong></th>
+<th><strong>Nube privada</strong></th>
+<th><strong>Nube híbrida</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Infraestructura</td>
+<td>Compartida entre muchos clientes (multiinquilino), propiedad del proveedor</td>
+<td>Exclusiva de una organización, en sus instalaciones o en las de un tercero</td>
+<td>Pública y privada conectadas entre sí</td>
+</tr>
+<tr>
+<td>Coste</td>
+<td>Sin inversión inicial; pago por uso. Puede dispararse con un uso intensivo y constante</td>
+<td>Inversión o cuota elevada; rentable con una carga alta y estable</td>
+<td>Intermedio: lo estable en la privada, los picos en la pública</td>
+</tr>
+<tr>
+<td>Escalabilidad</td>
+<td>Muy alta y casi inmediata</td>
+<td>Limitada a la capacidad instalada</td>
+<td>Alta: los picos se desbordan hacia la pública (<em>cloud bursting</em>)</td>
+</tr>
+<tr>
+<td>Control y personalización</td>
+<td>Bajo: se configuran servicios, no el hardware</td>
+<td>Máximo</td>
+<td>Alto para las cargas críticas</td>
+</tr>
+<tr>
+<td>Seguridad y cumplimiento</td>
+<td>Infraestructura muy protegida, pero el cliente debe configurar bien sus servicios y vigilar dónde se guardan los datos</td>
+<td>Facilita cumplir normativas estrictas al controlarlo todo</td>
+<td>Los datos sensibles se quedan en la parte privada</td>
+</tr>
+<tr>
+<td>Gestión</td>
+<td>La hace el proveedor; el cliente se centra en sus servicios</td>
+<td>Requiere personal técnico propio o contratado</td>
+<td>La más compleja: integrar, conectar y proteger dos entornos</td>
+</tr>
+<tr>
+<td>Adecuada para</td>
+<td><em>Startups</em> y pymes, webs y aplicaciones con demanda variable, entornos de desarrollo y pruebas</td>
+<td>Sectores regulados (banca, sanidad, administración), datos muy sensibles, grandes organizaciones con carga estable</td>
+<td>Organizaciones con datos sensibles y demanda variable; migraciones progresivas a la nube</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">La nube pública no es insegura por definición</p>
+<p>Los grandes proveedores invierten en seguridad mucho más de lo que puede invertir la mayoría de las empresas, y muchas administraciones y bancos usan nube pública. La mayor parte de los incidentes no se deben a fallos del proveedor, sino a <strong>errores de configuración del cliente</strong> (véase el modelo de responsabilidad compartida, apartado 9). Lo que sí exige la nube pública es elegir bien el proveedor, la región donde se guardan los datos y las condiciones del contrato.</p>
+</div>
+<h3 id="42-el-acuerdo-de-nivel-de-servicio-sla">4.2. El acuerdo de nivel de servicio (SLA)<a class="headerlink" href="#42-el-acuerdo-de-nivel-de-servicio-sla" title="Permanent link">&para;</a></h3>
+<p>Al contratar un servicio en la nube, el <strong>acuerdo de nivel de servicio (SLA, <em>Service Level Agreement</em>)</strong> fija por escrito qué se compromete a cumplir el proveedor:</p>
+<ul>
+<li><strong>Disponibilidad</strong>: porcentaje de tiempo en que el servicio estará operativo. Las diferencias que parecen pequeñas son grandes: un 99,9 % mensual admite unos <strong>43 minutos</strong> de caída al mes; un 99,99 %, solo unos <strong>4 minutos</strong>.</li>
+<li><strong>Soporte</strong>: canales de atención y tiempos máximos de respuesta según la gravedad de la incidencia.</li>
+<li><strong>Compensaciones</strong>: qué recibe el cliente (normalmente, créditos o descuentos en la factura) si el proveedor incumple lo pactado.</li>
+<li>Otros compromisos: rendimiento, ubicación de los datos, copias de seguridad, plazo para recuperar los datos al terminar el contrato.</li>
+</ul>
+<h3 id="43-uno-o-varios-proveedores-multinube">4.3. Uno o varios proveedores: multinube<a class="headerlink" href="#43-uno-o-varios-proveedores-multinube" title="Permanent link">&para;</a></h3>
+<p>Una decisión importante es si contratar con <strong>un único proveedor</strong> o con <strong>varios</strong>. Se habla de <strong>multinube (<em>multicloud</em>)</strong> cuando una organización usa a la vez servicios de varios proveedores de nube pública (por ejemplo, el correo y la ofimática en uno, los servidores en otro y los servicios de IA en un tercero).</p>
+<ul>
+<li><strong>Ventajas</strong>: reduce la dependencia de un solo proveedor (<em>vendor lock-in</em>, apartado 6), permite elegir el mejor servicio o precio para cada necesidad y da resiliencia si un proveedor sufre una caída.</li>
+<li><strong>Inconvenientes</strong>: más complejidad en la gestión, la seguridad, la facturación y la integración, y necesidad de personal que conozca varias plataformas.</li>
+</ul>
+<p>No hay que confundirla con la nube híbrida: la <strong>híbrida</strong> combina nube <strong>pública y privada</strong>; la <strong>multinube</strong> combina <strong>varias nubes públicas</strong>. Ambas pueden darse a la vez.</p>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Un hospital quiere guardar las historias clínicas en infraestructura de uso exclusivo y bajo su control, pero usar servidores de un gran proveedor para absorber los picos de la web de cita previa.</p>
+<p><strong>¿Qué modelo de despliegue describe esta situación?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p><strong>Nube híbrida</strong>: combina una <strong>nube privada</strong> (datos sensibles bajo control exclusivo) con una <strong>nube pública</strong> (picos de demanda de la web), moviendo cargas entre ambas según coste, rendimiento o normativa.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una tienda en línea recibe un correo de su proveedor: «Este mes el servicio estuvo caído 2 horas; su SLA garantiza un 99,9 % de disponibilidad mensual».</p>
+<p><strong>¿Se ha cumplido el SLA? ¿Qué puede reclamar la tienda?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p><strong>No</strong>: un 99,9 % mensual admite unos 43 minutos de caída, y ha habido 120. La tienda puede reclamar la <strong>compensación</strong> que fije el SLA, normalmente créditos o un descuento en la factura.</p>
+</details>
+<h2 id="5-principales-proveedores-y-soberania-digital">5. Principales proveedores y soberanía digital<a class="headerlink" href="#5-principales-proveedores-y-soberania-digital" title="Permanent link">&para;</a></h2>
+<h3 id="51-principales-proveedores">5.1. Principales proveedores<a class="headerlink" href="#51-principales-proveedores" title="Permanent link">&para;</a></h3>
+<p>Los tres grandes proveedores globales de nube pública son <strong>Amazon Web Services (AWS)</strong>, <strong>Microsoft Azure</strong> y <strong>Google Cloud Platform (GCP)</strong>, que concentran la mayor parte del mercado mundial. Junto a ellos existen proveedores especializados o regionales, incluidos proveedores europeos (como OVHcloud o Ionos) que se promocionan destacando el cumplimiento estricto de la normativa europea de protección de datos.</p>
+<h3 id="52-residencia-de-datos-jurisdiccion-y-soberania-digital">5.2. Residencia de datos, jurisdicción y soberanía digital<a class="headerlink" href="#52-residencia-de-datos-jurisdiccion-y-soberania-digital" title="Permanent link">&para;</a></h3>
+<p>Al elegir un proveedor de nube aparecen tres conceptos que a menudo se confunden, pero que responden a preguntas distintas:</p>
+<ul>
+<li><strong>Residencia de datos</strong>: <strong>dónde</strong> se guardan físicamente los datos, es decir, en qué país o región están los centros de datos que los almacenan. La elige normalmente el cliente al seleccionar la región (apartado 10.1). Por ejemplo: «nuestros datos están en la región de Madrid».</li>
+<li><strong>Jurisdicción</strong>: <strong>qué leyes</strong> se aplican a esos datos y, por tanto, <strong>qué autoridades</strong> pueden exigir acceder a ellos. No depende solo de dónde están los datos, sino también de <strong>dónde tiene su sede el proveedor</strong>. Así, la ley estadounidense <em>CLOUD Act</em> (2018) permite a las autoridades de EE. UU. exigir a las empresas sujetas a su jurisdicción los datos que tengan bajo su control, aunque estén almacenados fuera de EE. UU. Y al revés: el RGPD protege los datos de las personas que están en la UE aunque se traten fuera de ella, y solo permite enviarlos a terceros países con garantías adecuadas.</li>
+<li><strong>Soberanía digital</strong>: la capacidad de una persona, empresa, administración o país de <strong>controlar y decidir</strong> sobre sus datos, su infraestructura y su tecnología <strong>sin depender de terceros</strong> que puedan imponer otras reglas. Va más allá de las dos anteriores: además de la residencia y la jurisdicción, incluye <strong>quién opera</strong> los sistemas (con qué personal y desde dónde), <strong>quién tiene las claves de cifrado</strong> y si se puede <strong>cambiar de proveedor</strong> sin quedar atrapado (<em>vendor lock-in</em>, apartado 6).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Residencia de datos</strong></th>
+<th><strong>Jurisdicción</strong></th>
+<th><strong>Soberanía digital</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pregunta que responde</td>
+<td>¿Dónde están los datos?</td>
+<td>¿Qué leyes se aplican y quién puede exigir acceder a ellos?</td>
+<td>¿Quién controla de verdad los datos y la tecnología?</td>
+</tr>
+<tr>
+<td>De qué depende</td>
+<td>De la ubicación de los centros de datos (región)</td>
+<td>De dónde están los datos, de la sede del proveedor y de dónde están las personas afectadas</td>
+<td>De la residencia, la jurisdicción, quién opera los sistemas, quién guarda las claves y la capacidad de cambiar de proveedor</td>
+</tr>
+<tr>
+<td>Cómo se asegura</td>
+<td>Eligiendo la región en el contrato o en la consola del proveedor</td>
+<td>Eligiendo proveedores sujetos solo a la legislación deseada y revisando el contrato</td>
+<td>Combinando todo lo anterior: proveedores o nubes soberanas, cifrado con claves propias, estándares abiertos que faciliten migrar</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Una analogía: la caja fuerte</p>
+<p>Imagina que guardas documentos en una caja fuerte de alquiler. La <strong>residencia</strong> es la ciudad donde está la caja. La <strong>jurisdicción</strong> es qué jueces pueden ordenar que se abra, lo que depende también de quién es el dueño del banco. La <strong>soberanía</strong> es si la llave la tienes tú y si puedes llevarte los documentos a otro banco cuando quieras.</p>
+</div>
+<p>Lo importante es que <strong>una cosa no garantiza la otra</strong>: tener los datos en Madrid (residencia en la UE) con un proveedor con sede en EE. UU. no evita que ese proveedor esté sujeto también a la jurisdicción estadounidense. Por eso, para datos especialmente sensibles, han surgido las llamadas <strong>nubes soberanas</strong>: proveedores europeos o servicios de los grandes proveedores operados por empresas europeas independientes (por ejemplo, S3NS, de Thales con tecnología de Google, en Francia), y opciones de <strong>cifrado con claves gestionadas por el propio cliente</strong>, para que ni el proveedor pueda leer los datos sin su permiso. A escala europea, iniciativas como <strong>Gaia-X</strong> buscan reglas comunes para una nube europea interoperable y fiable.</p>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una administración pública europea descarta a un proveedor porque su matriz está sujeta a leyes de un tercer país que podrían obligarle a entregar datos alojados aunque el cliente esté en la UE.</p>
+<p><strong>¿Qué concepto está pesando en esa decisión?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>La <strong>jurisdicción</strong> a la que está sujeto el proveedor, y con ella la <strong>soberanía digital</strong> de la administración: aunque los datos residan en la UE, la sede del proveedor podría someterlos a leyes extranjeras y la administración perdería el control sobre quién puede acceder a ellos.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Clasifica cada afirmación según se refiera a la <strong>residencia de datos</strong>, la <strong>jurisdicción</strong> o la <strong>soberanía digital</strong>:</p>
+<ol>
+<li>«Hemos configurado todos nuestros servicios en la región de Fráncfort».</li>
+<li>«Como el proveedor tiene su sede en un tercer país, sus autoridades podrían pedirle nuestros datos».</li>
+<li>«Ciframos los datos con claves que solo guardamos nosotros y usamos formatos abiertos para poder cambiar de proveedor en cualquier momento».</li>
+<li>«Al tratar datos de clientes europeos, se nos aplica el RGPD aunque nuestros servidores estén fuera de la UE».</li>
+</ol>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<ol>
+<li><strong>Residencia de datos</strong>: indica dónde se guardan físicamente.</li>
+<li><strong>Jurisdicción</strong>: qué leyes y autoridades pueden exigir acceso, por la sede del proveedor.</li>
+<li><strong>Soberanía digital</strong>: control real sobre los datos (las claves) y capacidad de cambiar de proveedor.</li>
+<li><strong>Jurisdicción</strong>: qué leyes se aplican, en este caso por dónde están las personas afectadas.</li>
+</ol>
+</details>
+<h2 id="6-ventajas-e-inconvenientes-de-migrar-a-la-nube">6. Ventajas e inconvenientes de migrar a la nube<a class="headerlink" href="#6-ventajas-e-inconvenientes-de-migrar-a-la-nube" title="Permanent link">&para;</a></h2>
+<p><strong>Ventajas:</strong></p>
+<ul>
+<li>Reducción de la inversión inicial en infraestructura propia (se pasa de un gasto de capital, <em>CAPEX</em>, a un gasto operativo recurrente, <em>OPEX</em>).</li>
+<li>Escalabilidad casi inmediata ante picos de demanda.</li>
+<li>Acceso desde cualquier lugar y dispositivo.</li>
+<li>El proveedor se encarga del mantenimiento físico, las actualizaciones de seguridad de la infraestructura y, en muchos casos, de la disponibilidad garantizada mediante acuerdos de nivel de servicio (SLA).</li>
+<li>Facilita la colaboración y el trabajo distribuido.</li>
+</ul>
+<p><strong>Inconvenientes:</strong></p>
+<ul>
+<li><strong>Dependencia del proveedor (<em>vendor lock-in</em>)</strong>: cambiar de proveedor puede resultar técnica y económicamente costoso.</li>
+<li>Dependencia de la conectividad a internet: sin conexión, el acceso al servicio puede verse comprometido.</li>
+<li>Preocupaciones de seguridad y privacidad, especialmente con datos sensibles (se desarrolla en el apartado 9).</li>
+<li>Coste a largo plazo: el pago por uso puede acabar siendo más caro que una infraestructura propia bien dimensionada, si el uso es intensivo y constante en el tiempo.</li>
+<li>Cuestiones de soberanía digital, ya comentadas.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una empresa con una carga de trabajo intensiva y constante durante todo el año se plantea si migrarlo todo a la nube pública le saldrá más barato que su centro de datos actual, que está bien dimensionado.</p>
+<p><strong>¿Es necesariamente más barata la nube en este caso? ¿Qué otro riesgo debería valorar?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>No necesariamente: con uso <strong>intensivo y constante</strong>, el pago por uso puede acabar costando más que una infraestructura propia bien dimensionada. Además debería valorar el <strong>vendor lock-in</strong>: cambiar de proveedor más adelante puede ser técnica y económicamente costoso.</p>
+</details>
+<h2 id="7-del-cloud-al-edge-edge-computing-fog-y-mist">7. Del <em>cloud</em> al <em>edge</em>: edge computing, fog y mist<a class="headerlink" href="#7-del-cloud-al-edge-edge-computing-fog-y-mist" title="Permanent link">&para;</a></h2>
+<p>Enviar <strong>todos</strong> los datos a la nube no siempre es la mejor opción: si hay millones de sensores generando datos cada segundo, o si una máquina necesita reaccionar en milisegundos, esperar la ida y vuelta hasta un centro de datos lejano introduce <strong>latencia</strong>, consume <strong>ancho de banda</strong> y crea <strong>dependencia de la conexión</strong>. La respuesta es <strong>acercar el procesamiento al lugar donde se generan los datos</strong>.</p>
+<h3 id="71-edge-computing-computacion-en-el-borde">7.1. Edge computing (computación en el borde)<a class="headerlink" href="#71-edge-computing-computacion-en-el-borde" title="Permanent link">&para;</a></h3>
+<p>El <strong>edge computing</strong> consiste en procesar los datos <strong>en el propio dispositivo o muy cerca de él</strong> (una pasarela, un pequeño servidor local, el propio sensor "inteligente"), en lugar de enviarlos todos a la nube. A la nube solo se envían los <strong>resultados</strong> o los datos que de verdad conviene conservar o analizar de forma global.</p>
+<p>No sustituye a la nube, la <strong>complementa</strong>: el <em>edge</em> se encarga de la respuesta inmediata y del filtrado local; la nube, del almacenamiento histórico, el análisis a gran escala, el entrenamiento de modelos de IA y la gestión centralizada.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Cloud computing</strong></th>
+<th><strong>Edge computing</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dónde se procesa</td>
+<td>Centro de datos remoto</td>
+<td>En el dispositivo o cerca de él</td>
+</tr>
+<tr>
+<td>Latencia</td>
+<td>Mayor (ida y vuelta por internet)</td>
+<td>Muy baja (local)</td>
+</tr>
+<tr>
+<td>Ancho de banda</td>
+<td>Alto (se envía todo)</td>
+<td>Bajo (se envía lo esencial)</td>
+</tr>
+<tr>
+<td>Dependencia de la conexión</td>
+<td>Alta</td>
+<td>Baja: sigue funcionando sin conexión</td>
+</tr>
+<tr>
+<td>Cómputo y almacenamiento</td>
+<td>Prácticamente ilimitados</td>
+<td>Limitados por el hardware local</td>
+</tr>
+<tr>
+<td>Gestión y actualización</td>
+<td>Centralizada y sencilla</td>
+<td>Más compleja (muchos nodos distribuidos)</td>
+</tr>
+<tr>
+<td>Coste</td>
+<td>Pago por uso; sube con mucho tráfico</td>
+<td>Inversión en hardware local</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ventajas del edge</strong>: respuesta en tiempo real, menos tráfico de red, funcionamiento aunque falle la conexión y posibilidad de que los datos sensibles no salgan de las instalaciones (privacidad).</p>
+<p><strong>Desventajas del edge</strong>: menor capacidad de proceso y almacenamiento, mantenimiento y actualización más difíciles (muchos equipos repartidos) y necesidad de proteger físicamente los nodos.</p>
+<p><strong>Situaciones reales donde se aplica el <em>edge</em>:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Sector</th>
+<th>Ejemplo</th>
+<th>Por qué en el borde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Automoción</td>
+<td>Asistentes a la conducción: aviso de salida de carril, frenada automática de emergencia; vehículo autónomo</td>
+<td>Hay que decidir en milisegundos y no se puede depender de la cobertura</td>
+</tr>
+<tr>
+<td>Industria</td>
+<td>Una cámara de visión artificial descarta piezas defectuosas en la línea; un autómata corrige la posición de un brazo robótico</td>
+<td>Tiempo real; enviar vídeo continuo a la nube saturaría la red</td>
+</tr>
+<tr>
+<td>Sanidad</td>
+<td>Dispositivos médicos que monitorizan en casa a pacientes crónicos, analizan sus constantes y avisan solo ante anomalías</td>
+<td>Respuesta inmediata y menos datos de salud saliendo del dispositivo</td>
+</tr>
+<tr>
+<td>Comercio</td>
+<td>Cámaras y sensores en tienda que miden la afluencia, detectan estanterías vacías o permiten cobrar sin cajero</td>
+<td>Gran volumen de vídeo procesado en la tienda; a la nube solo suben recuentos y alertas</td>
+</tr>
+<tr>
+<td>Energía</td>
+<td>Contadores inteligentes y equipos de las subestaciones que equilibran la red y aíslan averías</td>
+<td>Reacción local inmediata y gestión más eficiente y sostenible de la red</td>
+</tr>
+<tr>
+<td>Seguridad</td>
+<td>Una cámara reconoce una matrícula en local y solo sube el texto</td>
+<td>Ahorro de ancho de banda y más privacidad</td>
+</tr>
+</tbody>
+</table>
+<p>El <strong>5G</strong> (véase UD2) refuerza este modelo: su baja latencia permite que los operadores ofrezcan capacidad de cómputo en su propia red, muy cerca de las antenas (<em>multi-access edge computing</em>, MEC), sin que el dato tenga que viajar hasta un centro de datos lejano.</p>
+<h3 id="72-fog-computing-y-mist-computing">7.2. Fog computing y mist computing<a class="headerlink" href="#72-fog-computing-y-mist-computing" title="Permanent link">&para;</a></h3>
+<p>Entre el <em>edge</em> y la nube pueden existir <strong>capas intermedias</strong> que reparten el procesamiento según su urgencia y su alcance:</p>
+<ul>
+<li><strong>Fog computing (computación en la niebla)</strong>: capa intermedia formada por nodos con cierta capacidad (pasarelas IoT, routers, pequeños servidores) situados en la <strong>red local o de área</strong>, entre los dispositivos y la nube. Agregan y preprocesan los datos de muchos dispositivos antes de decidir qué se resuelve localmente y qué sube a la nube. Zona de aplicación: una fábrica, un edificio, una subestación eléctrica, una <em>smart city</em> por barrios.</li>
+<li><strong>Mist computing (computación en la bruma)</strong>: lleva el procesamiento <strong>al extremo mismo de la red</strong>, a los microcontroladores y sensores más simples. Realiza tareas mínimas (filtrar una lectura, disparar una alarma local) con muy poco consumo. Zona de aplicación: el propio nodo sensor, redes de sensores alimentadas por batería.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Origen del término <em>fog</em></p>
+<p><em>Fog</em> significa «niebla» en inglés: una nube pegada al suelo, es decir, cerca de donde se generan los datos. El término lo popularizó <strong>Cisco</strong> en 2012, que lo definió como una extensión de la nube hacia el borde de la red: cualquier dispositivo con capacidad de cómputo, almacenamiento y conexión a la red puede actuar como nodo <em>fog</em>.</p>
+</div>
+<p><strong>Casos de aplicación del <em>fog computing</em>:</strong></p>
+<ul>
+<li><strong><em>Smart city</em> y tráfico</strong>: un nodo en cada distrito reúne los datos de semáforos, cámaras y sensores de los cruces, ajusta los ciclos de los semáforos al momento y avisa a emergencias si detecta un accidente. A la nube solo suben estadísticas para la planificación.</li>
+<li><strong>E-salud en un hospital</strong>: un servidor de planta reúne las constantes que envían los monitores y <em>wearables</em> de todos los pacientes, detecta valores fuera de rango y avisa al personal sanitario sin esperar a la nube.</li>
+<li><strong>Videovigilancia</strong>: en un centro comercial, un servidor local analiza las imágenes de decenas de cámaras y solo envía alertas o los fragmentos relevantes, no horas de vídeo.</li>
+</ul>
+<p><strong>Casos de aplicación del <em>mist computing</em>:</strong></p>
+<ul>
+<li><strong>Termostato doméstico</strong>: su microcontrolador aplica reglas programadas (encender la calefacción a las 20:00 los días laborables si la temperatura baja de 19 °C) sin consultar a ningún servidor.</li>
+<li><strong>Detectores de fugas de agua, gas o humo</strong>: disparan la alarma local en cuanto detectan el problema y solo después notifican a la aplicación.</li>
+<li><strong>Sensores agrícolas con batería</strong>: miden la humedad del suelo y solo transmiten cuando el valor cambia de forma significativa, para que la batería dure años.</li>
+</ul>
+<p>Visto en conjunto se forma un <strong>continuo</strong>: <em>mist</em> (sensor) → <em>edge</em> (dispositivo o pasarela) → <em>fog</em> (red local) → <em>cloud</em> (centro de datos). Cada capa asume la parte del trabajo para la que es más eficiente: cuanto más cerca del dato, menor latencia y menor consumo de red; cuanto más cerca de la nube, más capacidad y más visión global.</p>
+<p>Las capas no son excluyentes y suelen convivir en un mismo sistema. En una <em>smart city</em>, por ejemplo, el sensor de una plaza de aparcamiento que solo avisa al cambiar de libre a ocupada es <em>mist</em>; la cámara de un cruce que cuenta vehículos es <em>edge</em>; el nodo que coordina los semáforos de un distrito es <em>fog</em>, y la plataforma municipal que analiza la movilidad de toda la ciudad durante años está en la <em>cloud</em>.</p>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Clasifica cada caso como <em>edge</em>, <em>fog</em>, <em>mist</em> o <em>cloud</em>:</p>
+<ol>
+<li>Un sensor de vibración que, con su microcontrolador, solo envía un aviso si supera un umbral.</li>
+<li>Un servidor en la propia fábrica que reúne los datos de todas las máquinas de una nave y decide qué sube al centro de datos.</li>
+<li>El entrenamiento de un modelo de IA con el histórico de dos años de toda la empresa.</li>
+<li>Un autómata de la línea que corrige la posición de un brazo en milisegundos.</li>
+</ol>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<ol>
+<li><strong>Mist</strong> — procesamiento mínimo en el propio sensor.</li>
+<li><strong>Fog</strong> — nodo intermedio en la red local que agrega y filtra.</li>
+<li><strong>Cloud</strong> — gran capacidad de cómputo y visión global, sin urgencia de milisegundos.</li>
+<li><strong>Edge</strong> — procesamiento junto a la máquina para responder en tiempo real.</li>
+</ol>
+</details>
+<h2 id="8-almacenamiento-y-copias-de-seguridad-en-la-nube">8. Almacenamiento y copias de seguridad en la nube<a class="headerlink" href="#8-almacenamiento-y-copias-de-seguridad-en-la-nube" title="Permanent link">&para;</a></h2>
+<p>El almacenamiento en la nube es uno de los servicios más extendidos, tanto a nivel personal (Google Drive, Dropbox, OneDrive) como profesional. Conviene distinguir:</p>
+<ul>
+<li><strong>Sincronización</strong>: los archivos se mantienen actualizados y accesibles desde varios dispositivos en tiempo real.</li>
+<li><strong>Copia de seguridad (<em>backup</em>)</strong>: copia adicional de los datos, pensada para poder recuperarlos si se pierden, se corrompen o son cifrados por un ataque de tipo <em>ransomware</em>. No es lo mismo sincronizar que respaldar: si un archivo sincronizado se borra o se cifra por error, ese cambio también se propaga a la nube, por lo que hace falta una estrategia de copias de seguridad con <strong>versiones históricas</strong>, no solo sincronización.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">La regla 3-2-1</p>
+<p>Una buena práctica de copias de seguridad consiste en mantener al menos <strong>3 copias</strong> de los datos, en <strong>2 soportes distintos</strong>, con <strong>1 copia fuera de las instalaciones</strong> (por ejemplo, en la nube). Aplicada a la nube: no basta con tener los datos solo en la nube ni solo en local; conviene combinar ambos.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Un usuario tiene todas sus fotos en una carpeta sincronizada con la nube. Un <em>ransomware</em> cifra la carpeta local y, al instante, esos archivos cifrados se suben también a la nube.</p>
+<p><strong>¿Por qué la sincronización no le ha servido de copia de seguridad? ¿Qué le habría protegido?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>La sincronización <strong>propaga cualquier cambio</strong>, incluido el cifrado malicioso: la copia de la nube queda igual de inservible. Le habría protegido una <strong>copia de seguridad con versiones históricas</strong> (poder restaurar una versión anterior al ataque) y aplicar la <strong>regla 3-2-1</strong>.</p>
+</details>
+<h2 id="9-seguridad-privacidad-y-cumplimiento-normativo-en-la-nube">9. Seguridad, privacidad y cumplimiento normativo en la nube<a class="headerlink" href="#9-seguridad-privacidad-y-cumplimiento-normativo-en-la-nube" title="Permanent link">&para;</a></h2>
+<h3 id="91-el-modelo-de-responsabilidad-compartida">9.1. El modelo de responsabilidad compartida<a class="headerlink" href="#91-el-modelo-de-responsabilidad-compartida" title="Permanent link">&para;</a></h3>
+<p>Un concepto clave para entender la seguridad en la nube es el <strong>modelo de responsabilidad compartida</strong>: el proveedor de la nube es responsable de la seguridad <em>de</em> la nube (la infraestructura física, la red, la virtualización), mientras que el cliente es responsable de la seguridad <em>en</em> la nube (la configuración de sus servicios, la gestión de accesos, el cifrado de sus propios datos, las copias de seguridad de su información). Un fallo de seguridad muy habitual no es un fallo del proveedor, sino una mala configuración por parte del cliente (por ejemplo, dejar un almacenamiento en la nube accesible públicamente por error).</p>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una empresa deja por error un almacenamiento en la nube accesible públicamente y se filtran datos de clientes. El proveedor alega que su infraestructura no ha fallado en ningún momento.</p>
+<p><strong>Según el modelo de responsabilidad compartida, ¿de quién es la responsabilidad?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>Del <strong>cliente</strong>. El proveedor responde de la seguridad <em>de</em> la nube (infraestructura física, red, virtualización); la <strong>configuración de los servicios y la gestión de accesos</strong> son seguridad <em>en</em> la nube, responsabilidad del cliente. Una mala configuración es el fallo más habitual.</p>
+</details>
+<h3 id="92-ataques-e-incidentes-en-la-nube">9.2. Ataques e incidentes en la nube<a class="headerlink" href="#92-ataques-e-incidentes-en-la-nube" title="Permanent link">&para;</a></h3>
+<p>Cuanto más se usa la nube, más atractiva resulta para los ciberdelincuentes. Se considera <strong>ataque a la nube</strong> cualquier ataque dirigido contra servicios alojados en plataformas de nube (SaaS, PaaS o IaaS) o contra las cuentas con las que se gestionan. Las causas más habituales de incidente son:</p>
+<ul>
+<li><strong>Mala configuración</strong>: almacenamiento o bases de datos accesibles desde internet sin contraseña, puertos abiertos o permisos más amplios de lo necesario. Le puede ocurrir a cualquiera: en diciembre de 2019, <strong>Microsoft</strong> dejó expuestos durante unas semanas unos <strong>250 millones de registros</strong> de su servicio de atención al cliente por unas reglas de seguridad mal configuradas en sus bases de datos. Su infraestructura no falló; falló la configuración.</li>
+<li><strong>Cuentas comprometidas</strong>: contraseñas débiles o reutilizadas, robadas mediante <em>phishing</em> o con programas maliciosos que las capturan del equipo del usuario. En 2024, unos atacantes accedieron a las cuentas de unas <strong>165 organizaciones</strong> clientes de la plataforma de datos <strong>Snowflake</strong> (entre ellas Ticketmaster y el Banco Santander) con credenciales robadas en cuentas que no tenían activada la verificación en dos pasos. La plataforma no fue vulnerada: bastó con entrar por la puerta con la llave de otro.</li>
+<li><strong>Claves y secretos expuestos</strong>: claves de acceso a la nube publicadas por descuido, por ejemplo en el código de un repositorio público.</li>
+<li><strong>Otros</strong>: <em>ransomware</em> que cifra también los datos sincronizados (apartado 8), ataques de denegación de servicio o vulnerabilidades en las aplicaciones que el cliente despliega.</li>
+</ul>
+<p><strong>Medidas básicas de protección</strong> (todas son responsabilidad del cliente):</p>
+<ul>
+<li>Activar la <strong>autenticación multifactor (MFA)</strong> en todas las cuentas, empezando por las de administración.</li>
+<li>Aplicar el <strong>mínimo privilegio</strong>: cada usuario o aplicación, solo con los permisos que necesita.</li>
+<li>Revisar la configuración con las herramientas que ofrece el propio proveedor, que avisan de recursos expuestos.</li>
+<li>Cifrar los datos, activar los <strong>registros de actividad y las alertas</strong>, y mantener <strong>copias de seguridad</strong> con versiones (apartado 8).</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">¿Hay que cambiar la contraseña cada pocos meses?</p>
+<p>Ya no se recomienda. Obligar a cambiarla periódicamente lleva a elegir contraseñas previsibles (<em>Verano2025!</em>, <em>Verano2026!</em>). Las recomendaciones actuales, como las del NIST, aconsejan contraseñas <strong>largas y únicas</strong> para cada servicio, un <strong>gestor de contraseñas</strong> y la <strong>MFA</strong>, y cambiarlas solo si hay indicios de que se han visto comprometidas.</p>
+</div>
+<p><strong>Gestión de incidentes.</strong> Los grandes proveedores publican guías para que sus clientes sepan actuar ante un incidente (véanse los enlaces al final de la unidad). Los pasos son similares en todas: <strong>detectar</strong> el incidente, <strong>contenerlo</strong> (por ejemplo, revocando las credenciales robadas), <strong>eliminar</strong> la causa, <strong>recuperar</strong> el servicio y <strong>aprender</strong> de lo ocurrido. Si se han visto afectados datos personales, el RGPD obliga a notificarlo a la autoridad de control (en España, la AEPD) en un plazo máximo de <strong>72 horas</strong>.</p>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Un atacante obtiene, mediante un correo de <em>phishing</em>, la contraseña de la cuenta de administración de la nube de una empresa y borra varios servidores. La cuenta no tenía activada la MFA.</p>
+<p><strong>¿Ha fallado la seguridad del proveedor? ¿Qué medida lo habría evitado y qué debe hacer primero la empresa?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p><strong>No</strong>: se trata de una <strong>cuenta comprometida</strong>, y la gestión de accesos es responsabilidad del cliente. La <strong>autenticación multifactor</strong> habría impedido entrar solo con la contraseña. Lo primero es <strong>contener</strong> el incidente: cambiar la contraseña, cerrar las sesiones abiertas y revocar las claves de acceso. Después, restaurar desde las copias de seguridad y revisar qué más ha tocado el atacante.</p>
+</details>
+<h3 id="93-cumplimiento-normativo">9.3. Cumplimiento normativo<a class="headerlink" href="#93-cumplimiento-normativo" title="Permanent link">&para;</a></h3>
+<p>Aspectos normativos relevantes en el contexto europeo y español:</p>
+<ul>
+<li><strong>RGPD</strong> (Reglamento General de Protección de Datos) y <strong>LOPDGDD</strong> (Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales): regulan el tratamiento de datos personales, también cuando se almacenan en la nube (se desarrolla con detalle en la UD5).</li>
+<li><strong>Residencia de los datos y transferencias internacionales</strong>: en qué país se almacenan los datos y si salen de la UE, algo que el RGPD solo permite con garantías adecuadas. Recuerda que la residencia no determina por sí sola la jurisdicción (apartado 5.2).</li>
+<li><strong>Esquema Nacional de Seguridad (ENS)</strong>: normativa española que establece los principios y requisitos de seguridad que deben cumplir las administraciones públicas, también aplicable cuando contratan servicios en la nube.</li>
+</ul>
+<h2 id="10-los-centros-de-datos">10. Los centros de datos<a class="headerlink" href="#10-los-centros-de-datos" title="Permanent link">&para;</a></h2>
+<p>La nube no es algo etéreo: todos sus servicios se ejecutan en <strong>centros de datos (<em>data centers</em>)</strong>, edificios llenos de equipos informáticos que funcionan las 24 horas del día.</p>
+<h3 id="101-que-es-un-centro-de-datos-y-donde-se-ubica">10.1. Qué es un centro de datos y dónde se ubica<a class="headerlink" href="#101-que-es-un-centro-de-datos-y-donde-se-ubica" title="Permanent link">&para;</a></h3>
+<p>Un <strong>centro de datos</strong> es una instalación diseñada para alojar y mantener en funcionamiento continuo una gran cantidad de equipos informáticos. Sus elementos principales son:</p>
+<ul>
+<li><strong>Equipos informáticos</strong>: servidores, sistemas de almacenamiento y equipos de red, montados en armarios normalizados (<em>racks</em>) alineados en pasillos.</li>
+<li><strong>Alimentación eléctrica redundante</strong>: varias acometidas, sistemas de alimentación ininterrumpida (SAI) y generadores, para que un corte de luz no detenga el servicio.</li>
+<li><strong>Refrigeración</strong>: los equipos generan mucho calor y deben mantenerse a temperatura y humedad controladas.</li>
+<li><strong>Conectividad</strong>: varias conexiones de fibra de distintos operadores, para que el fallo de una no deje el centro aislado.</li>
+<li><strong>Seguridad física</strong>: control de accesos, vigilancia, detección y extinción de incendios.</li>
+</ul>
+<p>Los grandes proveedores organizan sus centros de datos en <strong>regiones</strong> (zonas geográficas, como «Madrid» o «Fráncfort») y, dentro de cada región, en <strong>zonas de disponibilidad</strong>: centros de datos independientes, separados unos kilómetros y con alimentación y red propias, de modo que un incendio o una avería en uno no afecte a los demás. El cliente elige en qué región se guardan sus datos; los tres grandes proveedores ya tienen regiones en España.</p>
+<p>Para decidir dónde construir un centro de datos se valoran la <strong>energía</strong> (precio y disponibilidad de renovables), el <strong>clima</strong> (cuanto más frío, menos gasto en refrigeración), la <strong>conectividad</strong>, el <strong>riesgo de desastres naturales</strong>, la <strong>cercanía a los usuarios</strong> (menos latencia) y la <strong>legislación</strong> del país (véase la soberanía digital, apartado 5). Por seguridad física, los proveedores suelen indicar la región, pero no la dirección exacta de cada edificio.</p>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una empresa de Valencia va a contratar servidores en la nube para una aplicación con datos personales de clientes españoles. El proveedor le ofrece las regiones de Madrid, Irlanda y Virginia (EE. UU.).</p>
+<p><strong>¿Qué región le recomendarías y por qué? ¿Para qué le sirven las zonas de disponibilidad?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p><strong>Madrid</strong>: es la más cercana a sus usuarios (menor latencia) y mantiene los datos en España, lo que simplifica el cumplimiento del RGPD y responde a la soberanía digital. Irlanda también está en la UE, pero más lejos; Virginia queda fuera de la UE. Repartir los servidores entre varias <strong>zonas de disponibilidad</strong> de la región permite que la aplicación siga funcionando si falla uno de los centros de datos.</p>
+</details>
+<h3 id="102-refrigeracion-y-ubicaciones-singulares">10.2. Refrigeración y ubicaciones singulares<a class="headerlink" href="#102-refrigeracion-y-ubicaciones-singulares" title="Permanent link">&para;</a></h3>
+<p>Los servidores no se apagan nunca y el calor es su enemigo: acorta su vida útil y provoca averías. Por eso una parte importante de la energía de un centro de datos se dedica a refrigerarlo. Entre las técnicas habituales están organizar los <em>racks</em> en <strong>pasillos fríos y calientes</strong> para no mezclar el aire, el <strong>enfriamiento gratuito (<em>free cooling</em>)</strong> con aire o agua del exterior cuando el clima lo permite y la <strong>refrigeración líquida</strong>, que lleva el líquido refrigerante hasta los propios componentes.</p>
+<p>Esta necesidad ha llevado a buscar ubicaciones singulares:</p>
+<ul>
+<li><strong>Climas fríos</strong>: Meta construyó en 2013 un centro de datos en Luleå (Suecia), muy cerca del Círculo Polar Ártico, que se refrigera en gran parte con el aire exterior y se alimenta de energía hidroeléctrica.</li>
+<li><strong>Bajo el mar: el Project Natick de Microsoft</strong>. Tras un primer prototipo frente a la costa de California (2015), en 2018 Microsoft sumergió frente a las islas Orcadas (Escocia) un contenedor hermético de 12 metros con <strong>864 servidores</strong>. Al sacarlo en 2020, la tasa de averías había sido aproximadamente <strong>una octava parte</strong> de la de un centro de datos equivalente en tierra, gracias a la atmósfera de nitrógeno, sin humedad y sin personas manipulando los equipos.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Ventajas de un centro de datos submarino</th>
+<th>Inconvenientes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Refrigeración gratuita con el agua del mar</td>
+<td>Las averías no se pueden reparar: hay que sacar el contenedor a la superficie</td>
+</tr>
+<tr>
+<td>Cerca de las costas, donde vive gran parte de la población (menos latencia)</td>
+<td>Llevar la electricidad y la conexión de red exige cables submarinos costosos</td>
+</tr>
+<tr>
+<td>Despliegue rápido de una unidad prefabricada</td>
+<td>Posible impacto ambiental (calentamiento local del agua) y permisos complejos</td>
+</tr>
+<tr>
+<td>Posibilidad de alimentarse con energías renovables marinas (eólica marina, corrientes)</td>
+<td>Las renovables marinas son intermitentes y necesitan una fuente de respaldo</td>
+</tr>
+</tbody>
+</table>
+<p>Microsoft no llegó a comercializar los centros submarinos: en 2024 confirmó que el proyecto no continuaría, aunque aprovechó lo aprendido sobre fiabilidad y refrigeración en sus centros de datos en tierra.</p>
+<h3 id="103-sostenibilidad-y-eficiencia">10.3. Sostenibilidad y eficiencia<a class="headerlink" href="#103-sostenibilidad-y-eficiencia" title="Permanent link">&para;</a></h3>
+<p>Como se avanzó en la UD1, los centros de datos que sostienen la nube consumen cantidades muy significativas de electricidad y, en muchos casos, de agua para refrigeración. Los grandes proveedores de nube compiten actualmente por mejorar su eficiencia energética, mediante indicadores como el <strong>PUE (<em>Power Usage Effectiveness</em>)</strong>, que mide la relación entre la energía total consumida por un centro de datos y la que realmente utilizan sus equipos informáticos (cuanto más próximo a 1, más eficiente es el centro de datos), así como mediante el uso de energías renovables y la ubicación de centros de datos en climas fríos que reducen la necesidad de refrigeración activa.</p>
+<p>Se habla de <strong>nube verde</strong> (<em>green cloud</em>) para referirse al conjunto de prácticas que reducen el impacto ambiental de la nube. Sus objetivos son <strong>maximizar la eficiencia energética</strong>, <strong>alargar la vida y reciclar los equipos</strong> y <strong>minimizar el uso de materiales peligrosos</strong>. Entre las medidas más importantes están:</p>
+<ul>
+<li><strong>Energías renovables</strong>: los grandes proveedores compran o generan electricidad solar, eólica e hidroeléctrica para sus centros de datos.</li>
+<li><strong>IA para ahorrar energía</strong>: algoritmos que ajustan la refrigeración en cada momento según la carga y la temperatura exterior.</li>
+<li><strong>Reutilizar el calor</strong>: en lugar de expulsarlo al exterior, el calor de los servidores se aprovecha para calentar viviendas y edificios mediante redes de <strong>calefacción urbana</strong>. En Estocolmo (Suecia) es una práctica impulsada por la propia ciudad, y en Odense (Dinamarca) el centro de datos de Meta calienta miles de viviendas.</li>
+<li><strong>Economía circular de los equipos</strong>: los servidores se renuevan cada pocos años. En lugar de desecharlos, se reacondicionan y revenden, se reutilizan sus componentes o se recuperan los materiales valiosos (cobre, oro, tierras raras). La basura electrónica contiene además sustancias peligrosas, como plomo o mercurio, y en Europa debe gestionarse como residuo de aparatos eléctricos y electrónicos (<strong>RAEE</strong>). Antes de reutilizar o reciclar un disco, hay que <strong>borrar los datos de forma segura</strong> o destruirlo.</li>
+<li><strong>Compartir la infraestructura</strong>: muchas empresas tienen servidores propios funcionando a una fracción de su capacidad. Al usar IaaS, los recursos se comparten entre muchos clientes y los equipos del proveedor trabajan mucho más aprovechados, con lo que se necesita menos hardware y menos energía para el mismo trabajo.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>El centro de datos A tiene un PUE de 1,1 y el centro de datos B, un PUE de 1,8.</p>
+<p><strong>¿Cuál es más eficiente energéticamente y qué significa ese número?</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<p>El <strong>A</strong> (PUE 1,1). El PUE es la relación entre la energía total que consume el centro de datos y la que usan realmente sus equipos informáticos: cuanto más cerca de 1, menos energía se "pierde" en refrigeración y otros usos. Un PUE de 1,8 significa que por cada vatio útil se consumen 0,8 adicionales.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">💡 Comprueba que lo has entendido</p>
+<p>Una empresa tiene en su oficina tres servidores propios que funcionan las 24 horas a un 10 % de su capacidad, y va a renovarlos. Se plantea pasar sus servicios a IaaS.</p>
+<p><strong>Indica dos motivos por los que el cambio puede ser más sostenible y qué debe hacer con los servidores antiguos.</strong></p>
+</div>
+<details class="note">
+<summary>Ver respuesta</summary>
+<ul>
+<li><strong>Mejor aprovechamiento</strong>: en la nube los recursos se comparten y los equipos trabajan cerca de su capacidad, en lugar de tres servidores casi ociosos consumiendo energía.</li>
+<li><strong>Centros de datos más eficientes</strong>: PUE más bajo, energías renovables y, en algunos casos, reutilización del calor.</li>
+<li><strong>Servidores antiguos</strong>: borrar los datos de forma segura y entregarlos para su reacondicionamiento o a un gestor autorizado de RAEE, nunca a la basura.</li>
+</ul>
+</details>
+<hr />
+<h2 id="actividades">Actividades<a class="headerlink" href="#actividades" title="Permanent link">&para;</a></h2>
+<p><span class="actividad-titulo"><strong>Actividad 3.1 — Diseña tu estrategia de copias de seguridad</strong></span></p>
+<p>Aplicando la regla 3-2-1, diseña una estrategia de copias de seguridad para los archivos de un pequeño negocio (por ejemplo, una peluquería con un ordenador para la gestión de citas y facturación). Indica qué soportes usarías y con qué frecuencia harías las copias.</p>
+<p><span class="actividad-titulo"><strong>Actividad 3.2 — Modelo de responsabilidad compartida</strong></span></p>
+<p>Busca información sobre un incidente de seguridad real relacionado con almacenamiento en la nube mal configurado (por ejemplo, un bucket de almacenamiento accesible públicamente por error). Explica si la responsabilidad fue del proveedor o del cliente, según el modelo de responsabilidad compartida.</p>
+<p><span class="actividad-titulo"><strong>Actividad 3.3 — ¿Mist, edge, fog o cloud?</strong></span></p>
+<p>Para cada escenario, decide en qué capa se procesarían los datos y justifícalo en una línea:</p>
+<ol>
+<li>Un coche autónomo que decide frenar ante un obstáculo.</li>
+<li>El análisis del histórico de ventas de dos años de toda la empresa.</li>
+<li>Un sensor de temperatura con batería que solo envía un aviso si supera un umbral.</li>
+<li>Un servidor en una nave industrial que reúne los datos de todas sus máquinas y decide qué sube al centro de datos.</li>
+<li>La copia de seguridad diaria de los archivos de la oficina.</li>
+</ol>
+<p><span class="actividad-titulo"><strong>Actividad 3.4 — ¿En qué nivel trabajas?</strong></span></p>
+<p>Indica en qué nivel de servicio (IaaS, PaaS o SaaS) se realiza cada tarea y justifícalo brevemente:</p>
+<ol>
+<li>Crear una máquina virtual y elegir su sistema operativo.</li>
+<li>Ampliar la memoria RAM de un servidor virtual.</li>
+<li>Configurar una red virtual y sus reglas de cortafuegos.</li>
+<li>Subir el código de una aplicación web a una plataforma que la ejecuta y la escala automáticamente.</li>
+<li>Crear una base de datos gestionada para una aplicación que estás programando.</li>
+<li>Enviar un correo electrónico desde Gmail.</li>
+<li>Registrar una factura en un ERP en la nube.</li>
+<li>Dar de alta a un nuevo empleado en Microsoft 365 y asignarle una licencia.</li>
+</ol>
+<p><span class="actividad-titulo"><strong>Actividad 3.5 — ¿Dónde está la nube?</strong></span></p>
+<p>Elige un proveedor (Google Cloud, AWS o Microsoft Azure) y busca en su web el mapa de sus regiones de nube (tienes los enlaces al final de la unidad).</p>
+<ol>
+<li>¿Cuántas regiones tiene y en cuántos continentes?</li>
+<li>¿Tiene alguna región en España? ¿Dónde y desde cuándo?</li>
+<li>Si una empresa de tu localidad quisiera alojar allí una aplicación con datos de clientes, ¿qué región le recomendarías y por qué?</li>
+<li>Busca dónde están los centros de datos de Google y explica, con los criterios del apartado 10.1, por qué crees que se eligió alguna de esas ubicaciones.</li>
+</ol>
+<h2 id="enlaces-web-de-interes">Enlaces web de interés<a class="headerlink" href="#enlaces-web-de-interes" title="Permanent link">&para;</a></h2>
+<p><strong>Conceptos y normativa</strong></p>
+<ul>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/145/final">Definición de computación en la nube del NIST (SP 800-145)</a>, en inglés.</li>
+<li><a href="https://ens.ccn.cni.es/">Esquema Nacional de Seguridad (CCN)</a>.</li>
+<li><a href="https://www.aepd.es/">Agencia Española de Protección de Datos (AEPD)</a>: guías sobre protección de datos y notificación de brechas.</li>
+<li><a href="https://www.incibe.es/empresas">INCIBE: ciberseguridad para empresas</a>.</li>
+</ul>
+<p><strong>Principales proveedores y sus regiones</strong></p>
+<ul>
+<li><a href="https://aws.amazon.com/es/about-aws/global-infrastructure/">AWS: infraestructura global</a>.</li>
+<li><a href="https://cloud.google.com/about/locations">Google Cloud: ubicaciones</a>.</li>
+<li><a href="https://azure.microsoft.com/es-es/explore/global-infrastructure/">Microsoft Azure: infraestructura global</a>.</li>
+<li><a href="https://www.google.com/about/datacenters/">Centros de datos de Google</a>.</li>
+<li><a href="https://natick.research.microsoft.com/">Project Natick (Microsoft)</a>, en inglés.</li>
+</ul>
+<p><strong>Seguridad y respuesta a incidentes</strong></p>
+<ul>
+<li><a href="https://aws.amazon.com/es/compliance/shared-responsibility-model/">AWS: modelo de responsabilidad compartida</a>.</li>
+<li><a href="https://docs.aws.amazon.com/whitepapers/latest/aws-security-incident-response-guide/">AWS: guía de respuesta a incidentes de seguridad</a>, en inglés.</li>
+<li><a href="https://cloud.google.com/docs/security/incident-response">Google Cloud: respuesta a incidentes</a>, en inglés.</li>
+<li><a href="https://learn.microsoft.com/es-es/security/operations/incident-response-overview">Microsoft: introducción a la respuesta a incidentes</a>.</li>
+</ul>
+<h2 id="mapa-conceptual">Mapa conceptual<a class="headerlink" href="#mapa-conceptual" title="Permanent link">&para;</a></h2>
+<figure>
+  <img alt="Mapa conceptual de la Unidad 3: la computación en la nube y sus tres ramas —concepto y niveles, funciones y uso en la empresa, y arquitecturas y retos" src="../assets/img/ud3-mapa-conceptual.png" width="960" />
+<br />
+<figcaption>Síntesis de la unidad: la computación en la nube se aborda desde su <strong>concepto y niveles</strong> (definición, características del NIST, modelos de servicio IaaS/PaaS/SaaS y modelos de despliegue), sus <strong>funciones y uso en la empresa</strong> (procesar y almacenar datos, ejecutar aplicaciones, trabajo colaborativo, ventajas e inconvenientes y copias de seguridad) y sus <strong>arquitecturas y retos</strong> (del *cloud* al *edge*, *fog* y *mist*; seguridad y responsabilidad compartida; soberanía digital y sostenibilidad).</figcaption>
+</figure>
+<h2 id="autoevaluacion">Autoevaluación<a class="headerlink" href="#autoevaluacion" title="Permanent link">&para;</a></h2>
+<details class="question">
+<summary>1. Cita las cinco características esenciales de la computación en la nube según el NIST.</summary>
+<p>Autoservicio bajo demanda, acceso amplio a la red, recursos compartidos (<em>pooling</em>), elasticidad rápida y servicio medido (pago por uso).</p>
+</details>
+<details class="question">
+<summary>2. ¿Qué diferencia hay entre IaaS y SaaS?</summary>
+<p>En IaaS el proveedor ofrece solo la infraestructura básica (servidores, almacenamiento, redes) y el cliente gestiona el sistema operativo, las aplicaciones y los datos. En SaaS el proveedor ofrece la aplicación completa lista para usar, y el cliente solo gestiona su configuración y sus datos.</p>
+</details>
+<details class="question">
+<summary>3. ¿Qué es el <em>vendor lock-in</em>?</summary>
+<p>La dependencia de un proveedor concreto que dificulta, técnica o económicamente, migrar a otro proveedor distinto.</p>
+</details>
+<details class="question">
+<summary>4. Explica la diferencia entre sincronización y copia de seguridad en la nube.</summary>
+<p>La sincronización mantiene los archivos actualizados en tiempo real entre dispositivos, pero un borrado o cifrado accidental también se propaga. La copia de seguridad crea una copia adicional, normalmente con versiones históricas, pensada específicamente para poder recuperar los datos ante una pérdida o ataque.</p>
+</details>
+<details class="question">
+<summary>5. ¿En qué consiste el modelo de responsabilidad compartida en la nube?</summary>
+<p>El proveedor es responsable de la seguridad <em>de</em> la nube (infraestructura física, red, virtualización); el cliente es responsable de la seguridad <em>en</em> la nube (configuración de sus servicios, gestión de accesos, cifrado y copias de seguridad de sus propios datos).</p>
+</details>
+<details class="question">
+<summary>6. ¿Qué diferencia hay entre nube pública, privada e híbrida?</summary>
+<p>La nube pública es infraestructura compartida por múltiples clientes y gestionada por un proveedor externo. La nube privada es de uso exclusivo de una organización, con más control y más coste. La nube híbrida combina ambas, moviendo cargas entre una y otra según coste, rendimiento o normativa.</p>
+</details>
+<details class="question">
+<summary>7. ¿Qué mide el PUE de un centro de datos y qué valor es mejor?</summary>
+<p>El PUE (<em>Power Usage Effectiveness</em>) mide la relación entre la energía total que consume el centro de datos y la que usan realmente sus equipos informáticos. Cuanto más próximo a 1, más eficiente es el centro de datos.</p>
+</details>
+<details class="question">
+<summary>8. ¿En qué consiste la regla 3-2-1 de copias de seguridad?</summary>
+<p>Mantener al menos 3 copias de los datos, en 2 soportes distintos, con 1 copia fuera de las instalaciones (por ejemplo, en la nube).</p>
+</details>
+<details class="question">
+<summary>9. ¿Qué diferencia hay entre residencia de datos, jurisdicción y soberanía digital?</summary>
+<p>La <strong>residencia de datos</strong> indica dónde se guardan físicamente los datos. La <strong>jurisdicción</strong>, qué leyes se les aplican y qué autoridades pueden exigir acceder a ellos, lo que depende también de la sede del proveedor. La <strong>soberanía digital</strong> es la capacidad de controlar de verdad los datos y la tecnología sin depender de terceros: incluye las dos anteriores y además quién opera los sistemas, quién guarda las claves de cifrado y si se puede cambiar de proveedor.</p>
+</details>
+<details class="question">
+<summary>10. Cita tres funciones principales de la nube.</summary>
+<p>Por ejemplo: almacenamiento e intercambio de información, procesamiento de datos bajo demanda, ejecución de aplicaciones y APIs, bases de datos gestionadas, copia de seguridad y recuperación ante desastres, y plataforma de desarrollo y despliegue.</p>
+</details>
+<details class="question">
+<summary>11. Indica dos posibilidades que ofrece la nube para el trabajo en la empresa.</summary>
+<p>Por ejemplo: colaboración en tiempo real sobre los mismos documentos con historial de versiones, acceso multidispositivo y multisede a la información, teletrabajo y equipos distribuidos, o escritorio como servicio (DaaS).</p>
+</details>
+<details class="question">
+<summary>12. ¿Qué es el <em>edge computing</em> y qué ventaja principal aporta frente al <em>cloud computing</em>?</summary>
+<p>Consiste en procesar los datos en el propio dispositivo o muy cerca de él, en lugar de enviarlos todos a la nube. Su ventaja principal es la <strong>baja latencia</strong> (respuesta en tiempo real), además de reducir el tráfico de red y poder seguir funcionando sin conexión. A cambio, tiene menos capacidad de cómputo y almacenamiento y es más difícil de mantener.</p>
+</details>
+<details class="question">
+<summary>13. ¿Qué diferencia hay entre <em>fog</em> y <em>mist computing</em>?</summary>
+<p>El <em>fog computing</em> es una capa intermedia en la red local o de área (pasarelas, routers, pequeños servidores) que agrega y preprocesa los datos de muchos dispositivos antes de decidir qué sube a la nube. El <em>mist computing</em> lleva el procesamiento al extremo mismo de la red, a los microcontroladores y sensores más simples, para tareas mínimas y de muy bajo consumo.</p>
+</details>
+<details class="question">
+<summary>14. ¿Qué perfil profesional se asocia a cada nivel de servicio (IaaS, PaaS y SaaS)?</summary>
+<p><strong>IaaS</strong>: administración de sistemas y redes en la nube (más cercano a ASIR). <strong>PaaS</strong>: desarrollo de aplicaciones (DAW y DAM). <strong>SaaS</strong>: usuarios profesionales y personal que administra la aplicación y da soporte.</p>
+</details>
+<details class="question">
+<summary>15. ¿Qué es un SLA y qué suele incluir?</summary>
+<p>El acuerdo de nivel de servicio (<em>Service Level Agreement</em>): el compromiso escrito del proveedor sobre la <strong>disponibilidad</strong> del servicio (por ejemplo, 99,9 %), el <strong>soporte</strong> y sus tiempos de respuesta, y las <strong>compensaciones</strong> si no se cumple.</p>
+</details>
+<details class="question">
+<summary>16. ¿Qué diferencia hay entre nube híbrida y multinube?</summary>
+<p>La nube <strong>híbrida</strong> combina nube pública y privada. La <strong>multinube</strong> usa a la vez servicios de <strong>varios proveedores de nube pública</strong>, sobre todo para reducir la dependencia de uno solo. Pueden darse a la vez.</p>
+</details>
+<details class="question">
+<summary>17. ¿Qué son las regiones y las zonas de disponibilidad de un proveedor de nube?</summary>
+<p>Una <strong>región</strong> es la zona geográfica donde el proveedor tiene sus centros de datos y donde el cliente elige guardar sus datos. Las <strong>zonas de disponibilidad</strong> son centros de datos independientes dentro de una región, con alimentación y red propias, para que la avería de uno no detenga el servicio.</p>
+</details>
+<details class="question">
+<summary>18. Cita una ventaja y un inconveniente de los centros de datos submarinos como el Project Natick.</summary>
+<p><strong>Ventaja</strong>: refrigeración gratuita con el agua del mar (y menos averías, o cercanía a la población costera). <strong>Inconveniente</strong>: no se pueden reparar sin sacarlos a la superficie (o el coste de los cables de energía y red, o el posible impacto ambiental).</p>
+</details>
+<details class="question">
+<summary>19. ¿Qué empresa popularizó el modelo SaaS y qué aportó AWS en 2006?</summary>
+<p><strong>Salesforce</strong>, que en 1999 empezó a ofrecer su CRM a través del navegador. En 2006, <strong>AWS</strong> lanzó S3 y EC2, almacenamiento y servidores virtuales de pago por uso, que marcaron el inicio del IaaS moderno.</p>
+</details>
+<details class="question">
+<summary>20. Cita dos causas habituales de incidentes de seguridad en la nube y una medida contra cada una.</summary>
+<p><strong>Mala configuración</strong> (por ejemplo, almacenamiento accesible desde internet): revisar la configuración con las herramientas del proveedor y aplicar el mínimo privilegio. <strong>Cuentas comprometidas</strong> (contraseñas débiles o robadas): activar la autenticación multifactor y usar contraseñas largas y únicas.</p>
+</details>
+<details class="question">
+<summary>21. ¿Qué es la nube verde? Cita dos medidas que la hacen posible.</summary>
+<p>El conjunto de prácticas que reducen el impacto ambiental de la nube. Por ejemplo: usar energías renovables, reutilizar el calor de los centros de datos para calefacción urbana, reacondicionar y reciclar los equipos (RAEE) o compartir la infraestructura para aprovecharla mejor.</p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../ud2/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: UD2. Tecnologías digitales habilitadoras">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                UD2. Tecnologías digitales habilitadoras
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../ud4/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: UD4. Aplicación de la inteligencia artificial">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                UD4. Aplicación de la inteligencia artificial
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "navigation.footer", "toc.integrate", "search.highlight", "search.suggest", "content.code.copy", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
