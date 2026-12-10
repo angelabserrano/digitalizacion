@@ -489,19 +489,15 @@ Se habla de **nube verde** (*green cloud*) para referirse al conjunto de prácti
 
 ## Actividades
 
-<span class="actividad-titulo">**Actividad 3.1 — IaaS, PaaS o SaaS**</span>
-
-Elabora una tabla con al menos seis servicios en la nube que utilices o conozcas (por ejemplo, Google Drive, un hosting web, Microsoft 365, una máquina virtual...) y clasifica cada uno según el modelo de servicio (IaaS, PaaS o SaaS) al que pertenece, justificando brevemente tu clasificación.
-
-<span class="actividad-titulo">**Actividad 3.2 — Diseña tu estrategia de copias de seguridad**</span>
+<span class="actividad-titulo">**Actividad 3.1 — Diseña tu estrategia de copias de seguridad**</span>
 
 Aplicando la regla 3-2-1, diseña una estrategia de copias de seguridad para los archivos de un pequeño negocio (por ejemplo, una peluquería con un ordenador para la gestión de citas y facturación). Indica qué soportes usarías y con qué frecuencia harías las copias.
 
-<span class="actividad-titulo">**Actividad 3.3 — Modelo de responsabilidad compartida**</span>
+<span class="actividad-titulo">**Actividad 3.2 — Modelo de responsabilidad compartida**</span>
 
 Busca información sobre un incidente de seguridad real relacionado con almacenamiento en la nube mal configurado (por ejemplo, un bucket de almacenamiento accesible públicamente por error). Explica si la responsabilidad fue del proveedor o del cliente, según el modelo de responsabilidad compartida.
 
-<span class="actividad-titulo">**Actividad 3.4 — ¿Mist, edge, fog o cloud?**</span>
+<span class="actividad-titulo">**Actividad 3.3 — ¿Mist, edge, fog o cloud?**</span>
 
 Para cada escenario, decide en qué capa se procesarían los datos y justifícalo en una línea:
 
@@ -511,7 +507,7 @@ Para cada escenario, decide en qué capa se procesarían los datos y justifícal
 4. Un servidor en una nave industrial que reúne los datos de todas sus máquinas y decide qué sube al centro de datos.
 5. La copia de seguridad diaria de los archivos de la oficina.
 
-<span class="actividad-titulo">**Actividad 3.5 — ¿En qué nivel trabajas?**</span>
+<span class="actividad-titulo">**Actividad 3.4 — ¿En qué nivel trabajas?**</span>
 
 Indica en qué nivel de servicio (IaaS, PaaS o SaaS) se realiza cada tarea y justifícalo brevemente:
 
@@ -524,11 +520,7 @@ Indica en qué nivel de servicio (IaaS, PaaS o SaaS) se realiza cada tarea y jus
 7. Registrar una factura en un ERP en la nube.
 8. Dar de alta a un nuevo empleado en Microsoft 365 y asignarle una licencia.
 
-<span class="actividad-titulo">**Actividad 3.6 — Debate: ¿centros de datos bajo el mar?**</span>
-
-La clase se divide en dos equipos: uno defiende la instalación de centros de datos submarinos como el Project Natick (apartado 10.2) y el otro se opone. Cada equipo prepara al menos tres argumentos (coste, fiabilidad, latencia, energía, impacto ambiental, mantenimiento...) apoyados en información que encuentre en internet. Tras el debate, redactad entre todos una conclusión: ¿por qué crees que Microsoft no siguió adelante con el proyecto?
-
-<span class="actividad-titulo">**Actividad 3.7 — ¿Dónde está la nube?**</span>
+<span class="actividad-titulo">**Actividad 3.5 — ¿Dónde está la nube?**</span>
 
 Elige un proveedor (Google Cloud, AWS o Microsoft Azure) y busca en su web el mapa de sus regiones de nube (tienes los enlaces al final de la unidad).
 
